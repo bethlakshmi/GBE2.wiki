@@ -16,7 +16,10 @@ Also, there is a soft link from ~/django to the django project dir. So when you 
 $ cd django 
 will take you to where you want to be
 
-### django shell tricks:
+### settings.py on the server
+Please do not touch settings.py on the server without checking in with at least Jon and Betty, and do not push changes affecting the expo/expo directory without making sure settings.py is not overwritten. The file on the server is modified, and these changes are not in the repo. (and should not be)
+
+## django shell tricks:
 [Resetting user passwords](Resetting user passwords)
 
 [Setup user as admin](Set up user as admin)
