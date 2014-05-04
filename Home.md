@@ -25,5 +25,5 @@ Please do not touch settings.py on the server without checking in with at least 
 [Setup user as admin](Set up user as admin)
 
 ## Useful python idioms
-[Appending to a dict] (Appending to a dict)
+[Appending to a list within a dict] (Appending to a list within a dict)
 
