@@ -27,3 +27,4 @@ Please do not touch settings.py on the server without checking in with at least 
 ## Useful python idioms
 [Appending to a list within a dict] (Appending to a list within a dict)
 
+[Uniquifying a list] (Uniquifying a list)
