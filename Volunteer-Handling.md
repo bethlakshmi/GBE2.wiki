@@ -84,5 +84,6 @@ All of the forms are displayed on a single privileged page in a basic spreadshee
 Name / Email / Hotel? / # of Shifts Desired / Availability / Interests / Conflicts / Pre-event? / Bio<BR />
 My suggestion is that there are radio buttons at the beginning (left end) of every entry.  The Volunteer Coordinator can select an individual line item and then select one of two buttons at the top of the page: **Edit** or **Delete**
 
+***
 
-
+_Still to Do:_ Figure out how the VC assigns volunteers to individual shifts.
