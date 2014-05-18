@@ -2,6 +2,9 @@ Welcome to the GBE2 wiki!
 
 Some notes. Feel free to impose structure or order if you wish. 
 
+## Requirements discussions
+[Volunteer Handling] (Requirements:Volunteer Handling)
+
 ## Server notes
 ### aliases
 some aliases are defined:
