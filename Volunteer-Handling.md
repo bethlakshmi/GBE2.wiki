@@ -86,6 +86,35 @@ Name / Email / Hotel? / # of Shifts Desired / Availability / Interests / Conflic
 
 My suggestion is that there are radio buttons at the beginning (left end) of every entry.  The Volunteer Coordinator can select an individual line item and then select one of two buttons at the top of the page: **Edit** or **Delete**
 
+##Seeing the Volunteer List
+We need to create a privilege setting that allows a user to see and comment on the Volunteer list.  Once this is done, Scratch can figure out who gets this privilege.  Off the top of my head, it's department heads, so:
+* Registration (Betty)
+* Security (Seth)
+* Conference (Scandal)
+* Stage Crew (stage managers)
+* Lighting Crew (Hunter)
+* Audio Crew (Mike Bergman)
+* Scratch
+* Volunteer Coordinator (TBD)
+
+_This is list is for reference only_ The **action item** is to create a privilege that, once assigned to a user, allows that user to see and comment upon any given volunteer.
+
+##Assigning Volunteers to Shifts
+A volunteer shift is a type of event.  The ability to create a Volunteer Shift is a privileged operation which can be assigned to any user through the use of the 'Assign Privilege' functionality.
+
+Volunteer shifts have the following attributes:
+
+* **Title** Very short title for the shift (i.e., "Usher", "Follow Spot Operator", or "Vendor Liaison")
+* **Description** Longer, punchier, description of what the shift entails, including any requirements i.e., "Theater Tech experience strongly suggested" or "You must attend a 30 minute training session on Friday at 2 p.m.")
+* **Date** calendar date.  A pop-up calendar would be cool, but anything that let's us get the date in here in a consistent fashion is fine.  We'll be scheduling people from Thursday (Feb 19, 2015) through Monday (Feb 23, 2015), but I think we should be able to schedule any date we want so people can ultimately use this for things like pre-event gatherings.
+* **Start Time** I prefer A.M./P.M. to military time.  If we want, this can be a pulldown menu with times on the half-hour.
+* **Duration** in hours with the ability to recognize and understand 1/2 hours as decimals (i.e., if I put in "2" it knows that the end time is two hours from the start time.  If I enter "3.5" it knows the end time is three and one half hours from the start time).  This can be a simple text field or a pulldown menu with whole and half increments from 0.5 to 8.0 inclusive (i.e., 0.5; 1; 1.5; 2; 2.5; 3 ... 7; 7.5; 8)
+* **Location** I'm happy to have this be a pulldown menu so we can standardize terminology and spelling, but I'm concerned that I won't be able to give a comprehensive list in advance.  Unforeseen things come up for volunteer shifts.  Off the top of my head, the list is: _Classrooms; Crispus Attucks; Haym Solomon; Main Theater; Merch Table; Registration Desk; Paul Revere; Pool; Vendor Hall_ some of these could be omitted for ease of use (i.e., the "Merch Table" is in the "Vendor Hall"; both "Crispus Attucks" and "Haym Solomon" are a subset of "Classrooms"). 
+* **Max. Volunteers** The most number of users who can be assigned to this shift.  There should be an easy, visual way, to quickly tell which shifts are full when looking at the schedule (I'd suggest the text is greyed out).  **If the Volunteer Coordinator tries to assign a volunteer to a shift that is already full** he gets a warning which says "This shift is already full.  Are you sure you want to assign this person?" with an "OK" and a "Cancel" button.  "OK" will assign the user to the shift over the maximum; "Cancel" will abort the process.
+
+_More to come_
+
+Once created, the volunteer shift should appear on the **Schedule** and should be visible to anyone (registered or not), but there should be no way for a user to sign themselves up for it.  All users must be assigned to Volunteer Shifts by the Volunteer Coordinator.  
 ***
 
 _Still to Do:_ Figure out how the VC assigns volunteers to individual shifts.
