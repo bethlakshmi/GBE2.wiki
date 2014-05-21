@@ -82,7 +82,7 @@ The Volunteer Coordinator has the following options to respond to the submitted 
 
 All of the forms are displayed on a single privileged page in a basic spreadsheet format: <BR />
 
-Name / Email / Hotel? / # of Shifts Desired / Availability / Interests / Conflicts / Pre-event? / Bio<BR />
+Name / Email / Hotel? / # of Shifts Desired / Availability / Interests / Conflicts / Pre-event? / Bio / Comments<BR />
 
 My suggestion is that there are radio buttons at the beginning (left end) of every entry.  The Volunteer Coordinator can select an individual line item and then select one of two buttons at the top of the page: **Edit** or **Delete**
 
