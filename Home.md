@@ -31,3 +31,12 @@ Please do not touch settings.py on the server without checking in with at least 
 [Appending to a list within a dict] (Appending to a list within a dict)
 
 [Uniquifying a list] (Uniquifying a list)
+
+## Team Meetings
+
+Are Thursdays at 10:00 PM EDT, 7:00 PM PDT.
+
+1 617 444 4901
+Bridge 483032
+
+This conference bridge will work if Betty is on, it's her bridge.  The moderator code is held by her, so if someone else is moderating, we need a different bridge on an ad hoc basis.
