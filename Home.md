@@ -6,6 +6,9 @@ Some notes. Feel free to impose structure or order if you wish.
 [Volunteer Handling] (Volunteer Handling)
 
 ## Server notes
+
+### Pushing changes to the server
+[pushing changes](pushing changes)
 ### aliases
 some aliases are defined:
 
