@@ -4,8 +4,8 @@ Some notes, need much revision.
 
 * There is a clone of the repo on the server at /git-drop/GBE2. Pull to this clone to get latest versions onto the server. (no need to sftp)
 * there is a directory called /old-site which can be used to hold the initial state of the site before you start messing around with it. I strongly suggest that you make use of this:
-    cd /django
-    cp -r . /old-site
+`    cd /django`
+    `cp -r . ../old-site`
 * Live code is in the live code directory, aliased as /django. cd into the live directory and copy appropriate files
 ** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py and also ensure that django-key.txt exists and is correct.
 * remember to start the django virtual environment before trying to use manage.py or it won't work. There is an alias for this, just type
