@@ -22,4 +22,6 @@ Some notes, need much revision.
 
 and then realize that you've just overwritten any images and files that have been uploaded. Fortunately, you did copy them to old-site, right? Retrieve them now. 
 * if changes to the code require database changes, first try syncdb. If that works, great. If not, use dbshell to tinker with the sql by hand. Betty and Jon are resources for this. 
+> NOTE from BETTY:  When I ran a db cleanup, I found that python manage.py sqlclear gbe didn't clean everything up, I had to go into the a2hosting.com site, use cpanel and drop all the tables through several iterations to get all the indexing of foriegn keys to let go.  This could be because I put the database into an indeterminate state with some other loading issues.  After clearing out all tables, I was able to python manage.py dbsync and it went through the install process (asking for an admin account) as expected.
+
 * if you are playing with the server and get into trouble, call Jon. 
