@@ -8,8 +8,8 @@ Some notes, need much revision.
 
 * there is a directory called /old-site which can be used to hold the initial state of the site before you start messing around with it. I strongly suggest that you make use of this:
 
-> `    cd /django`
->     `cp -r . ../old-site`
+`    cd /django`
+     `cp -r . ../old-site`
 
 * Live code is in the live code directory, aliased as /django. cd into the live directory and copy appropriate files
 ** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py and also ensure that django-key.txt exists and is correct.
