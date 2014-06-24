@@ -8,7 +8,7 @@ Some notes, need much revision.
 
 * there is a directory called /old-site which can be used to hold the initial state of the site before you start messing around with it. I strongly suggest that you make use of this:
 
-`    cd /django`
+     `cd /django`
 
      `cp -r . ../old-site`
 
