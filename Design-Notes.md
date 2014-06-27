@@ -157,13 +157,13 @@ _class_/_action_/_id_
 <tr>
 <td>Register (available when not logged in</td>
 <td>register</td>
-<td>Form Class</td>
-<td>Model Class</td>
+<td>UserCreateForm, ProfileForm</td>
+<td>User, Profile</td>
 </tr>     
 <tr>
-<td>Update Profile (when logged in)</td>
+<td>Update Profile (when logged in), also somes from first Register</td>
 <td>update_profile</td>
-<td>Form Class</td>
-<td>Model Class</td>
+<td>ProfilePreferencesForm, ParticipantForm</td>
+<td>Profile, ProfilePreferences</td>
 </tr>     
 </table>
