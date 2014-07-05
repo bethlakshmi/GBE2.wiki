@@ -16,7 +16,7 @@ Some notes, need much revision.
 ** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py and also ensure that django-key.txt exists and is correct.
 * remember to start the django virtual environment before trying to use manage.py or it won't work. There is an alias for this, just type
     djangoenv
-* now that you have got all of the files from the repo and into position, and you have the virtual environment running, it is necessary to run manage.py's collectstatic target to gather static files into the public directory. Run this command:
+* now that you have got all of the files from the repo and into position, and you have the virtual environment running, it is necessary to run manage.py's collectstatic target to gather static files into the public directory. Run this command (from /django, not from /django/expo):
 
     python manage.py collectstatic
 
