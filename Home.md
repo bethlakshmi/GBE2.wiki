@@ -7,6 +7,14 @@ Some notes. Feel free to impose structure or order if you wish.
 
 ## Server notes
 
+### Update the Live Site for Brown Paper Tickets
+
+There are two tables used for the BPT integration:  "Brown Paper Settings" and "Brown Paper Events".  Each can be modified using the Admin interface.  
+
+The "Brown Paper Settings" contains the authentication information for BPT.  It is equivalent to Scratch's password into BPT, so it should be kept secret.  If the table needs to be cleared, take a copy and update afterwards.
+
+The "Brown Paper Events" is a table listing all of the BPT event IDs that will be used on the website.  New events can be added by updating this list.  Again, if the table needs to be cleared, take a copy and update afterwards.
+
 ### Pushing changes to the server
 [pushing changes](pushing changes)
 ### aliases
