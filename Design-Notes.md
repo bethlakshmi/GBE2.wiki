@@ -24,10 +24,10 @@ _class_/_action_/_id_
 <td>Model Class</td>
 </tr>
 <tr>
-<td>Update Profile</td>
-<td>profile</td>
-<td>Form Class</td>
-<td>Model Class</td>
+<td>Logout -> Update Profile</td>
+<td>update_profile</td>
+<td>ParticipantForm, ProfilePreferencesForm</td>
+<td>Profile, ProfilePreferences</td>
 </tr>
 <tr>
 <td>?? profiles ??</td>
@@ -109,8 +109,8 @@ _class_/_action_/_id_
 <tr>
 <td>Click item within review volunteer list</td>
 <td>review_volunteer</td>
-<td>Form Class</td>
-<td>Model Class</td>
+<td>BidEvaluationForm, and readonly - VolunteerBidForm</td>
+<td>displays - Volunteer, uses - BidEvaluation</td>
 </tr>
 <tr>                  
 <td>I Want To... -> Sell My Stuff</td>
