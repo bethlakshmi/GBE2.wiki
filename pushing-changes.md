@@ -8,16 +8,21 @@ Some notes, need much revision.
 
 * there is a directory called /old-site which can be used to hold the initial state of the site before you start messing around with it. I strongly suggest that you make use of this:
 
-     `cd /django`
+     `cp -r webapps/gbetest/expo old-site`
 
-     `cp -r . ../old-site`
+* Live code is webapps/gbetest/expo, aliased as django (type "django" anywhere to return to here). cd into the live directory and copy appropriate files
 
-* Live code is in the live code directory, aliased as /django. cd into the live directory and copy appropriate files
-** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py and also ensure that django-key.txt exists and is correct.
-* remember to start the django virtual environment before trying to use manage.py or it won't work. There is an alias for this, just type
-    djangoenv
-* now that you have got all of the files from the repo and into position, and you have the virtual environment running, it is necessary to run manage.py's collectstatic target to gather static files into the public directory. Run this command (from /django, not from /django/expo):
+For a whole copy from git-drop:
 
+     'cp -r git-drop/GBE2/expo/ webapps/gbetest/'
+     'cp old-site/settings.py.bak webapps/gbetest/expo/expo/settings.py'
+
+
+** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py 
+
+* now that you have got all of the files from the repo and into position, and you have the virtual environment running, it is necessary to run manage.py's collectstatic target to gather static files into the public directory. Run this command set:
+
+    django
     python manage.py collectstatic
 
 and then realize that you've just overwritten any images and files that have been uploaded. Fortunately, you did copy them to old-site, right? Retrieve them now. 
