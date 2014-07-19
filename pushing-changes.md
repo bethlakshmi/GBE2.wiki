@@ -31,6 +31,6 @@ and then realize that you've just overwritten any images and files that have bee
 
 * After a DB total update, make sure that in the Admin the "Sites" value is burlesque-expo.com not example.com - or email for password resets will look funny.
 
-* User creation - there is now a sql file in ~/etc/gbe_important_files/make_users.sql - that runs an insertion script for our named user collection.  All users have very, very predictable static passwords - so if any user changes a password, this will reset it.  I ran this in the cpanel phpmyadmin GUI, but I suspect it can also run command line in the python mysql prompt - it's very benign sql.
+* Ticketing - if you have utterly hosed the database, you have destroyed tickeing information.  The critical information to save before and DB redo is in Ticketing -> Brown paper settings
 
 * if you are playing with the server and get into trouble, call Jon. 
