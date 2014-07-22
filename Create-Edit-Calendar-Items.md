@@ -1,6 +1,6 @@
-**Privileges:  **Calendar items can be editable, in their entirety, by all heads of staff and their deputees.  We do not need to worry about cross-area editing, this is a small enough group that people can be trusted not to get crazy with other people’s items.
+**Privileges:**  Calendar items can be editable, in their entirety, by all heads of staff and their deputees.  We do not need to worry about cross-area editing, this is a small enough group that people can be trusted not to get crazy with other people’s items.
 
-**Sub-privilege: ** There are some sub-cases of restricted permissions that can be considered as separate use cases, if this is easier
+**Sub-privilege:** There are some sub-cases of restricted permissions that can be considered as separate use cases, if this is easier
 
 1 – Teachers can edit the description of the classes they are teaching.  Teachers are seen as equivalent to each other – if multiple teachers are teaching the class, they can all edit.  Fields they can edit:  Title, Description.  The may NEVER edit any logistic details (time, place, length, materials fee) – if they have editing needs of this type, they will work it out with the class coordinator.  This goes for both master class teachers and conference class teachers.
 
