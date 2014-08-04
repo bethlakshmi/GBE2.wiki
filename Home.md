@@ -2,6 +2,8 @@ Welcome to the GBE2 wiki!
 
 Some notes. Feel free to impose structure or order if you wish. 
 
+## [Privilege Management] (Privilege Management)
+
 ## Requirements discussions
 [Volunteer Handling] (Volunteer Handling)
 
