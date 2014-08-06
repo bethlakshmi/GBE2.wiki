@@ -1,3 +1,21 @@
+### How To...
+
+In order to grant a user privileges, you yourself must have the ability to login to the Admin section of the GBE website (http://gbeadmin.webfactional.com/admin/).  If you're already logged into your GBE account, and have 'Staff' permissions, you'll be able to get there.
+
+Once on the admin page, go to click on the link _Users_ in the pane **Auth** (the first box) to get a list of registered users. 
+Click on the one that you'd like to modify. 
+You will see a section for "Groups" and a list of groups that you can add (or remove). Each of the Groups corresponds to a set of privileges: Act Review; Ticketing; etc.  Make the changes you wish to (add or remove Groups), and click **Save** in the lower right corner of the page.  That user now has those privileges and those pages will appear in the **Special** menu for that user.
+
+Current groups are:
+* Act Reviewers
+* Class Reviewers
+* Ticketing - Admin
+* Vendor Reviewers
+* Volunteer Reviewers
+
+
+###Background
+
 GBE has a simple privilege management system, detailed here. 
 
 1. Needed Functionality: 
