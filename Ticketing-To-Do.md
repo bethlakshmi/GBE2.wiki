@@ -33,13 +33,10 @@ These are things that I need from Marcus but not necessarily on 8/22
 
 I'm glad for it to be whoever wants it after seeing the infrastructure on 8/22.  I'll take, or give it away:
 
-1 - link ticketing to schedule items - given that we have no schedule items yet, this can't be done now.  In the old system, you went to a screen in ticketing (exists now), edited the ticket item and then picked what schedule items (aka "events" in the old system) were attached.  Then, if the ticket item was active, there was a link to the ticket and where to buy it (also not yet done).  It's not hard once scheduling is up.  
-
-2 - reporting - we showed counts per ticket or event - how many tickets, at what price, were purchases.  Not done yet.  Pretty easy, the key is the data (to be done in 8/22 work) and Scratch's brain on what he wants to see and how.  We have the model of the old reports which Betty can stage and screen shot quickly, but "take screen shot and do XYZ" is a useful conversation to be had with Scratch.
-
-3 - view tickets for user - another type of reporting - you used to be able to see the user's profile and see what she/he purchased.  The data will be there with the 8/22 work, but the display will not be.
-
-4 - user gets list of purchases - was on the users' home page - same as #3, but for user, not for admin and located on the home page.  Same thing - easy, once 8/22 work is done.
+1.  link ticketing to schedule items - given that we have no schedule items yet, this can't be done now.  In the old system, you went to a screen in ticketing (exists now), edited the ticket item and then picked what schedule items (aka "events" in the old system) were attached.  Then, if the ticket item was active, there was a link to the ticket and where to buy it (also not yet done).  It's not hard once scheduling is up.  
+2.  reporting - we showed counts per ticket or event - how many tickets, at what price, were purchases.  Not done yet.  Pretty easy, the key is the data (to be done in 8/22 work) and Scratch's brain on what he wants to see and how.  We have the model of the old reports which Betty can stage and screen shot quickly, but "take screen shot and do XYZ" is a useful conversation to be had with Scratch.
+3.  view tickets for user - another type of reporting - you used to be able to see the user's profile and see what she/he purchased.  The data will be there with the 8/22 work, but the display will not be.
+4. user gets list of purchases - was on the users' home page - same as #3, but for user, not for admin and located on the home page.  Same thing - easy, once 8/22 work is done.
 
 All together, these items are lower risk and not hard.  I understand well enough what's invovled that I'd feel comfortable doing the work, and I'm willing to say we can handle it.
 
