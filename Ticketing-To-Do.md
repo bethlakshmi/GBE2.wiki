@@ -12,7 +12,7 @@ Marcus will send follow up when ready.  Earlier is better and if Jon can't take 
 
 
 # 8/22 Deadline
-Marcus agreed to cover development work for 8/20 giving 2 days to test - that is documented [https://github.com/bethlakshmi/GBE2/wiki/Ticketing-for-bid-submission-blocking-%28the-8-22-work%29](here).  
+Marcus agreed to cover development work for 8/20 giving 2 days to test - that is documented [here](https://github.com/bethlakshmi/GBE2/wiki/Ticketing-for-bid-submission-blocking-%28the-8-22-work%29).  
 
 Key elements:
 * cron job
