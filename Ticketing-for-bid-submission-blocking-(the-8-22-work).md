@@ -47,7 +47,7 @@ This causes the API call to return an additional output parameter in the XML out
 
 a. If the purchaser also has a “tracker_id” that (from the Order List API call) matches to the User ID of a user in the system, the purchaser is linked to the user id encoded in the tracker_id.
 
-b. If this fails, then the system attempts to associate the purchaser to a user with a matching email address. 
+b. If this fails, then the system attempts to associate the purchaser to a user with a matching email address (gbe.Profile.purchase_email). 
 
 c. If this also fails, the system will associate the purchaser with a limbo user. 
 
