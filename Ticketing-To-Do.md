@@ -40,11 +40,11 @@ I'm glad for it to be whoever wants it after seeing the infrastructure on 8/22. 
 
 All together, these items are lower risk and not hard.  I understand well enough what's invovled that I'd feel comfortable doing the work, and I'm willing to say we can handle it.
 
-#1 requires scheduling data to be in a stable state
+1 requires scheduling data to be in a stable state
 
-#2 requires a baseline conversation with Scratch.  Can wait until November
+2 requires a baseline conversation with Scratch.  Can wait until November
 
-#3 & #4 become high importance after some critical mass of tickets are purchased.  A very strong place to start is #3 as an ASAP task to trade against ticketing.  #4 is so close we should do shortly after.
+3 & 4 become high importance after some critical mass of tickets are purchased.  A very strong place to start is #3 as an ASAP task to trade against ticketing.  #4 is so close we should do shortly after.
 
 
 
