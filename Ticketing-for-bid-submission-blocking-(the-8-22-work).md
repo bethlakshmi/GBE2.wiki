@@ -49,7 +49,10 @@ a. If the purchaser also has a “tracker_id” that (from the Order List API ca
 
 b. If this fails, then the system attempts to associate the purchaser to a user with a matching email address (gbe.Profile.purchase_email). 
 
-c. If this also fails, the system will associate the purchaser with a limbo user. 
+(Added by Marcus DeBoyz)
+c. If this fails too, then the system will attempt to associated the purchaser with a marching email address using the email address provided by the user at the time of sign up (user.email).  
+
+d. If this also fails, the system will associate the purchaser with a limbo user. 
 
 6) The system then saves the new purchaser and transaction objects to the database.
 
