@@ -31,5 +31,5 @@ Private data is never shown to non-staff users.
 
 
 **Long term ideas not needed immediately:**
-* Items may not always be publicly viewable - there should be a way to identify a group of people that see the event.  In particular - rehearsal slots are not on the public calendar - they are visible to tech crew, and performers for the given show.  Feature not needed until Act Bid process is complete (last year it was written in November)
+* Items may not always be publicly viewable - there should be a way to identify a group of people that see the event.  In particular - rehearsal slots and call times are not on the public calendar - they are visible to tech crew, and performers for the given show.  Feature not needed until Act Bid process is complete (last year it was written in November)
 
