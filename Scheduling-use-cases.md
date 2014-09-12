@@ -12,3 +12,5 @@ This the collection of scheduling use cases.
 * Volunteer for /Assign volunteers to events
 * Report on Participation
 * Display personalized schedule commitments
+
+## Actors & Privileges:
