@@ -24,4 +24,8 @@ There are 3 types of Calendar that we wish to display.  This can be subdivided e
 
 6 - The item is clickable, clicking the item gets the user to [Display Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) use case.
 
+# Nice to Have Later
 
+Calender on/off display per calendar.
+
+When we are first sorting out any of these 3 calendars, it would be a nice to have switch (can be controlled in Admin) for on/off so that the messy scheduling process is obscured until the schedule is somewhat hardened.
