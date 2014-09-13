@@ -6,7 +6,7 @@ This the collection of scheduling use cases.
 * [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items)
 * Assign acts to shows
 * Schedule Classes & Panels
-* Display Calendar Grid
+* [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid)
 * List of Classes of Conference
 * Assign Runners of Items to Items
 * Volunteer for /Assign volunteers to events
