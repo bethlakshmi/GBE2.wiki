@@ -1,1 +1,0 @@
-https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid
