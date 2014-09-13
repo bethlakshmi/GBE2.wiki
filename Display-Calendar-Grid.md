@@ -29,3 +29,7 @@ There are 3 types of Calendar that we wish to display.  This can be subdivided e
 Calender on/off display per calendar.
 
 When we are first sorting out any of these 3 calendars, it would be a nice to have switch (can be controlled in Admin) for on/off so that the messy scheduling process is obscured until the schedule is somewhat hardened.
+
+On/off would both control the public display of calendars and calendar menu items:
+- On = displayed in publically available menus and to any user (no login required)
+- Off = displayed in special menu item, and only for people with scheduling privilege
