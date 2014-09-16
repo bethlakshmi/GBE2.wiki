@@ -1,5 +1,5 @@
 This page is a general holding tank for use case writing.  
-It started as "Schedule Use Cases" and has grown to "Use cases most focused on 10/22".  Check dates - we'll try to keep updated in both places.
+It started as "Schedule Use Cases" and has grown to "Use cases most focused on 10/22".  Betty put in the needed end delivery dates.  See Google Doc, or get a copy of the schedule for more detailed rollbacks.
 
 **Second draft:**  Betty is building out list of use cases with a focus on 10/22 priority and letting Scratch review and edit.  Cross referenced to to-do list [here](https://docs.google.com/spreadsheets/d/1cGsnlU9MqoqRiWfKsSm1_zsN3NGfj7z8R8g0MzbMOqU/edit#gid=0) in GoogleDocs (if you don't have access, request will get routed to Betty).
 
