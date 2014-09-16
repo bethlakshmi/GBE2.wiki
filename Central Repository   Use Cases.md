@@ -16,7 +16,7 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * Report on Participation
 * Display personalized schedule commitments
 
-## Actors & Privileges:
+## Actors & Privileges for scheduling:
 Actors in the use case sense.  Not the Theater sense.
 
 * **Schedulers** - have total access to schedules.  They can do any of the use cases above.  We trust schedulers because messing with almost any schedule item is bad.  Schedulers are largely heads of staff, and occasionally assistants.  All heads of staff have the need to schedule volunteer shifts.  Conference Chair schedules class & panels, Scratch schedules a large chunk of the rest.
@@ -51,4 +51,18 @@ Actors in the use case sense.  Not the Theater sense.
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
 * Approve Art - not this year
+
+## Actors & Privileges for Bid, Review, and set status (aka Accept):
+
+Each bid type can have up to 3 tiers of control + the general public.  In general that means:
+
+* **The General Public** - sees nothing until something is accepted.  Accepted means someone with a high level of privilege meant that this was absolutely going to be part of the expo and therefor we should make the public aware.  Almost every acceptance case has a correlated display case.
+
+* **The Submitter** - the person who submitted the bid.  A submitter may be able to see their bid.  If the bid allowed drafts, there was a definite delination between drafts which are editable and submitted bids which are not editable, but which should be viewable.  If it was complex enough to justify a draft, it is complex enough to let them see their bid.  A submitter can see his/her own bid, and not anyone else's.
+
+* **Bid Type Review Committee** (optional in some cases) - a hand selected group of people who review certain types of bids.  Right now, that's classes/panels (aka conference content) and acts - and no other bid type.  They are assigned access discretely, and have access to a special menu.  We can trust them to be capable of using it, and/or asking for help.  They are responsible for reviewing bids of the given type, and providing honest feedback.  They can see each other's feedback.  There is 1 small group for each bid type.  They can see all details of a given bid and persona affiliatied with the bid, and some select profile info (contact info, for example).
+
+* **Bid Chairman** - the head of the Bid review committee.  Has all the powers of the committee, and is responsible for a final decision.  Even bids w/out a review committee have a person in charge.  Right now that's Scandal for conference content, Scratch for everything else, but in the long run, it should be delegatable bid type by bid type.  Bid chairs are the ONLY individuals with the power to approve/drop or otherwise change status of bids and to decide what acts are in what shows.
+
+
 
