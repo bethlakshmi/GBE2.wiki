@@ -46,7 +46,7 @@ Actors in the use case sense.  Not the Theater sense.
 ## Review:
 * [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
 * Review & Accept Panel - November, blocked by Volunteer as panelist.
-*** Review, Accept, & Cast Acts - review is done, Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
+* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is done, ** Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
 *** Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.**
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
