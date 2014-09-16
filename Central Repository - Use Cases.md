@@ -44,7 +44,7 @@ Actors in the use case sense.  Not the Theater sense.
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
-*** Review & Accept Class - review is done, Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
+*** [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
 * Review & Accept Panel - November, blocked by Volunteer as panelist.
 *** Review, Accept, & Cast Acts - review is done, Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
 *** Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.**
