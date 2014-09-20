@@ -1,5 +1,3 @@
-... in progress... -- Betty
-
 # Summary:
 
 A panel or class that comes from an idea, but not a prepared submission from a single teacher goes through a series of stages, each of which have a use case.  The overall workflow is:
