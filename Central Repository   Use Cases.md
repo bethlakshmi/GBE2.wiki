@@ -40,7 +40,7 @@ Actors in the use case sense.  Not the Theater sense.
 * Ad bid/edit existing draft - not this year!
 * Art bid/edit existing draft - not this year!
 * Costume bid/edit existing draft - 12/1/2014
-* **Volunteer as panelist - before 10/22**
+* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - before 10/22**
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
