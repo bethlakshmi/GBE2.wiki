@@ -6,9 +6,8 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 # Scheduling Cases
 * [Display Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) - need ASAP - blocker to other work
 * [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items) - need ASAP - blocker to other work.
-* Assign acts to shows
-* [Schedule Classes](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
-* Schedule Panels
+* Add/remove acts from shows
+* [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
 * [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items.
 * List of Classes of Conference
 * Assign Runners of Items to Items
@@ -40,12 +39,12 @@ Actors in the use case sense.  Not the Theater sense.
 * Ad bid/edit existing draft - not this year!
 * Art bid/edit existing draft - not this year!
 * Costume bid/edit existing draft - 12/1/2014
-* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - before 10/22**
+* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22**
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
 * [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
-* Review & Accept Panel - November, blocked by Volunteer as panelist.
+* [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November, blocked by Volunteer as panelist.
 * [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
 * **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.**
 * Approve Ads - not this year
