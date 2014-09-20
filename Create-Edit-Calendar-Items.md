@@ -33,34 +33,35 @@ Even nicer (but less strong):  a sortable filterable table
 
 7 – Staff member can add and delete the “key contributors” – who are identified by persona, troupe, combo – not by profile (user may hold more than 1 of these).  # of key contributors can be 0 for an event that is not yet staffed (we announce fashion show and art show and panels before we have key contributors identified)
 
-8 – If it’s easy (I think it should be easy) – the user can pick from a list of “key contributor” options (ie, teacher, panelist, moderator, etc).  There can be multiple groups of key contributors.  It is 1 item: n types of contributors: n # of people in the contributor list.  We don’t have enforce uniqueness (if there is 1 person is two groups, that’s fine… we can ask that staff be smart).
+8 – If it’s easy (I think it should be easy) – the user can pick from a list of “key contributor” options (ie, teacher, panelist, moderator, etc).  There can be multiple groups of key contributors.  It is 1 item to n types of contributors with n # of people in the contributor list.  We don’t have to enforce uniqueness (if there is 1 person in two groups, that’s fine… we can ask that staff be smart).
 
 Cases:
 -	panels – have moderator (1), and panelists (many)
 -	shows – have stage manager (1), tech staff (not public, many and many roles), performers (many)
--	classes (may.. never had before…) – have main teacher(s) and assistant teacher(s) – we’ve more often had co-teachers than main/assistant but we’ve had main assistant relationships a few rare times.
+-	classes – have main teacher(s) and assistant teacher(s) – we’ve more often had co-teachers than main/assistant but we’ve had main assistant relationships a few rare times.
 
-9 – there should be a “show/don’t show” checkbox.
-10 – (deferrable) – the user can add and delete volunteers. 
+9 – The choice to show or not show a contributor type is not part of this flow.  Contributor type should be a fixed list with display on/off hidden elsewhere (hard coding is not ideal, but we could easily put it in a table or something that is used only by Scratch or Betty)
 
-11 – The staff member makes all choices and saves/submits the form.
+(thought - volunteer add/remove is not part of this flow)
 
-12 – The form commits the data providing values are legal.  Default to unrestricted unless it’s just crazy illegal (negative experience, negative workshop fee).  Specific things to check:
+10 – The staff member makes all choices and saves/submits the form.
+
+11 – The form commits the data providing values are legal.  Default to unrestricted unless it’s just crazy illegal (negative experience, negative workshop fee).  Specific things to check:
 -	If any key contributor or volunteer has a schedule conflict, create a warning, but do not halt commit.
 -	If item is held in same place and time and as another event, create a warning, do not halt commit.
 -	(SCRATCH?) do we have to care about being outside the time of the expo.  Intercon had a specific time frame that limited you.  I don’t see a need for that, I think we can expect staff to be smart… but if we want to set a time, I suggest we make “outside of time bounds” a warning, not a block (you will inevitably want to make something outside of this time)
 
 
-13 – Updates appear immediately on other use cases.
+12 – Updates appear immediately on other use cases.
 
 **Alternate paths:**
 
 _Deletion_ – 
-Step 11 – instead of submitting, there is a secondary button for delete.  It deletes the event.
+Step 10 – instead of submitting, there is a secondary button for delete.  It deletes the event.
 
 12 – (thinking out loud) – it really deletes.   REALLY, REALLY.  I thought about a recoverable option, but then realized that we’d have business logic all over the place as people are committed to events, and that is a pain to keep implemented.
 
-_Teacher edit (bonus) – _
+_Teacher edit (don't need 10/22) – _
 
 1 – teacher gets a listing of classes they are teaching on their personal pane
 2 – teacher selects an edit list for the class
