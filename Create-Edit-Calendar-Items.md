@@ -61,7 +61,7 @@ Step 10 – instead of submitting, there is a secondary button for delete.  It d
 
 12 – (thinking out loud) – it really deletes.   REALLY, REALLY.  I thought about a recoverable option, but then realized that we’d have business logic all over the place as people are committed to events, and that is a pain to keep implemented.
 
-_Teacher edit (don't need 10/22) – _
+_Teacher edit (don't need 10/22)_
 
 1 – teacher gets a listing of classes they are teaching on their personal pane
 2 – teacher selects an edit list for the class
