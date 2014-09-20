@@ -8,7 +8,7 @@ A panel or class that comes from an idea, but not a prepared submission from a s
 2. Use Case 1 - setup items for volunteering - the class coordinator decided what is worth offering up for volunteer presenters.  Not every idea is a good one - ideas may be redundant with planned & staffed classes, they may simply be horrible, or they may need editing prior to submission.
 3. Use Case 2 - Volunteer to present - curated ideas from Use Case 1 are shown to the general public to solicit volunteers.
 4. Use Case 3 - Review Volunteers - The coordinator makes a choice and any chosen classes or panels go into scheduling like regular classes panels.
-5 Scheduling - [Schedule a Class](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) covers the scheduling part of this intake process.
+5. Scheduling - [Schedule a Class](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) covers the scheduling part of this intake process.
 
 ***
 
