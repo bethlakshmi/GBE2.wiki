@@ -11,7 +11,7 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * Add/remove acts from shows - covered by [Set status of Acts](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts).  That case can cover this.
 * [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
 * [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items.
-* List of Classes of Conference
+* List of Items - show, conference, volunteer, special
 * [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)
 * Assign Runners of Items to Items
 * Volunteer for /Assign volunteers to events
