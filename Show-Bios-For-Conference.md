@@ -8,5 +8,5 @@
  - Persona name
  - home page (if present)
  - city, state, country
- - Classes & Panels & Master Classes and ?Drop-in Classes? - with a link to the calendar item (Display Calendar Item)
+ - Classes & Panels & Master Classes and ?Drop-in Classes? - with a link to the calendar item ([Display Calendar Item](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items))
 
