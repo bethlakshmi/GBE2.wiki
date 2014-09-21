@@ -13,6 +13,9 @@ The item will have both publicly visible info, and info that is only available t
 
 ## Public data (depending on item and current state) include:
 * **Key contributors** = for classes that's teachers, for shows that's producers & stage managers, for panels the panelists, for volunteer positions the head of staff of that area, etc.  It's not *required*, but often there.  Contributor titles vary depending on event.  Nice to have would be ability to set the title?
+  - Also Extended by - [Show Performers in Show](https://github.com/bethlakshmi/GBE2/wiki/Show-performers-in-Show)
+  - Also Extended by - [Show Teacher/Panel Bios](https://github.com/bethlakshmi/GBE2/wiki/Show-Teacher-Panelist-Bios)
+
 * **Price and link to buy tickets** - there is often a mapping to the ticketing - event to ticket may be 1 event:n ticket group - where ticket prices increase over time (common for shows), n events to n tickets - where many events are part of one big ticket (conference covers all classes, whole shebang covers everything), or no ticket needed (free! all volunteer events).  Also 1 event may have several different types of tickets active at one time - for example, a show can be attended if you have the show ticket OR the whole shebang.
 * **Grid of perfomers** - for shows and shows ONLY - we show a grid of pictures and hover text bios for performers.  This is very intentional and should not be reimagined.  There are a LOT of performers in the show, and showing their images and giving a quick, not-navigational (hoverstate) way to see stuff about them is important.
 * **Teacher bios** - for classes/panels - we give bios of the key contributors either on the page or via a navigable link.  
