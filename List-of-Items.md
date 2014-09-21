@@ -24,6 +24,6 @@ This is the same basic use case, but it happens several different ways:
 3. There is a title for each type, such as "List of Classes"
 
 4. Each items shows:
- - Title - linked to Display Calendar Item for details
+ - Title - linked to [Display Calendar Item](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) for details
  - Date, time
  - Description - do we need to limit the size for descriptions...?
