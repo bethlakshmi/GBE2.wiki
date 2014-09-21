@@ -16,7 +16,7 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * Assign Runners of Items to Items
 * Volunteer for /Assign volunteers to events
 * Report on Participation
-* Display personalized schedule commitments
+* [Display Personal Schedule](https://github.com/bethlakshmi/GBE2/wiki/Display-personalized-schedule-commitments)
 
 ## Actors & Privileges for scheduling:
 Actors in the use case sense.  Not the Theater sense.
