@@ -1,15 +1,15 @@
 # Display Calendar Items
 
-Every item in the Calendar should be displayable.  The default state for a calendar item is displayed (it shows up in a calendar), but any item should also have the option to be made "hidden" (does not show up in Calendar).
+Every item in the Calendar should be displayable.  The default state for a calendar item is displayed (it shows up in a calendar), but any item should also have the option to be made "hidden" (does not show up in Calendar).  _See note at bottom of page_
 
 The item will have both publicly visible info, and info that is only available to staff members (any staff member).
 
 ## Public data **always** includes:
 * **Title** 
-* **Day** - events are not ever more than 1 day long, but they may lap over midnight (ie, run from 11:00 PM to 2:00 AM)
-* **Start Hour/minute** - seconds not needed, but may need 15 minute blocks and definitely half hour blocks.
-* **Duration** - at least in blocks of half an hour or more, may as well book in minutes (i.e., 1 block = 30 minutes, 2 blocks = 60 minutes, etc.).  Longest known event = vendor hall for 8 hours.  Shortest known = 30 minutes.  Average = 60 minutes.
-* **Description** - Paragraph or more, ideally with the ability to have some basic formatting (bold, italic) but we can live with text only if needed.  Being able to embed URL links would be nice but not required.
+* **Day**: Events are not ever more than 1 day long, but they may lap over midnight (ie, run from 11:00 PM to 2:00 AM).  Days are Thursday, Friday, Saturday, and Sunday.
+* **Start Hour/minute**: Definitely need to be specify at least half-hour blocks.  15 minute intervals would be all right too.  Individual minutes and seconds are not needed.
+* **Duration**: Can be specified in at least in blocks of half an hour or more, may as well book in minutes (i.e., 1 block = 30 minutes, 2 blocks = 60 minutes, etc.).  Longest known event = vendor hall for 8 hours.  Shortest known = 30 minutes.  Average = 60 minutes.
+* **Description**: Paragraph or more, ideally with the ability to have some basic formatting (bold, italic) but we can live with text only if needed.  Being able to embed URL links would be nice but not required.
 
 ## Public data (depending on item and current state) *may* include:
 * **Key contributors**: For classes, that's teachers; for shows, that's producers & stage managers; for panels, the panelists; for volunteer positions, the head of staff of that area, etc.  It's not _required_, but often there.  Contributor titles vary depending on event.  _Nice to have_ Ability to set the title for an individual (i.e., "Moderator: Jane Smith"; "Shift Head: John Smith").
