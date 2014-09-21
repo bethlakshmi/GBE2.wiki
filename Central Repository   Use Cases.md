@@ -25,11 +25,11 @@ Actors in the use case sense.  Not the Theater sense.
 
 * **Item Editors** - some people have limited access to edit calendar item content.  **Teachers** - can edit class descriptions and their bios (via personas).  **Moderators** of panels (but not panelists) can do the same.
 
-* **Privileged Viewers** - can see more than the public information.  Tech directors and other key stage crew can see - attendees to rehearsal slots, act tech info, performer contact info.  Conference helpers can see teacher contact info.  Anyone in charge of a volunteer shift can see volunteer contact info.  
+* **Privileged Viewers** - can see more than the public information but not edit it.  Tech directors and other key stage crew can see: attendees' rehearsal slots; act tech info; performer contact info.  Conference helpers can see teacher contact info.  Anyone in charge of a volunteer shift can see volunteer contact info.  
 
 * **Performers** cast in a show also see call time and have access to select a rehearsal slot.
 
-* **Participants** - most events do not have freely available signup.  **Volunteers** can volunteer for volunteer slots.  **Performers** can signup for performer slots.  In both cases there's a # cap to how many can get into a given slot.  Other types of events are paid events, and you have to pay with BPT to be part of the event.  It is low priority to cover the link between ticket buyers and the event in the GBE site, it's easy enough to get from BPT in the mean time.
+* **Participants** - most events do not have freely available signup.  **Volunteers** can volunteer for volunteer slots.  **Performers** can sign-up for rehearsal slots.  In both cases there's a # cap to how many can get into a given slot.  Other types of events are paid events, and you have to pay with BPT to be part of the event.  It is low priority to cover the link between ticket buyers and the event in the GBE site, it's easy enough to get from BPT in the mean time.
 
 
 # Bid, Review, Acceptance Cases:
@@ -48,7 +48,7 @@ Actors in the use case sense.  Not the Theater sense.
 ## Review:
 * [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
 * [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November, blocked by Volunteer as panelist.
-* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
+* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
 * **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.**
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
@@ -56,15 +56,15 @@ Actors in the use case sense.  Not the Theater sense.
 
 ## Actors & Privileges for Bid, Review, and set status (aka Accept):
 
-Each bid type can have up to 3 tiers of control + the general public.  In general that means:
+Each bid type can have up to 3 tiers of control plus the general public.  In general that means:
 
-* **The General Public** - sees nothing until something is accepted.  Accepted means someone with a high level of privilege meant that this was absolutely going to be part of the expo and therefor we should make the public aware.  Almost every acceptance case has a correlated display case.
+* **The General Public** - sees nothing until a bid is accepted.  Accepted means someone with a high level of privilege has decided that the bid item is absolutely going to be part of the Expo and therefore we should make the public aware of it.  Almost every acceptance case has a correlated display case.
 
-* **The Submitter** - the person who submitted the bid.  A submitter may be able to see their bid.  If the bid allowed drafts, there was a definite delination between drafts which are editable and submitted bids which are not editable, but which should be viewable.  If it was complex enough to justify a draft, it is complex enough to let them see their bid.  A submitter can see his/her own bid, and not anyone else's.
+* **The Submitter** - the person who submitted the bid.  A submitter is able to see their bid.  If the bid allowed drafts, there was a definite deliniation between drafts (which are editable) and submitted bids (which are not editable, but which are viewable).  If it was complex enough to justify a draft, it is complex enough to let them see their bid.  A submitter can only edit his/her own bid and see his/her own submitted bids.
 
-* **Bid Type Review Committee** (optional in some cases) - a hand selected group of people who review certain types of bids.  Right now, that's classes/panels (aka conference content) and acts - and no other bid type.  They are assigned access discretely, and have access to a special menu.  We can trust them to be capable of using it, and/or asking for help.  They are responsible for reviewing bids of the given type, and providing honest feedback.  They can see each other's feedback.  There is 1 small group for each bid type.  They can see all details of a given bid and persona affiliatied with the bid, and some select profile info (contact info, for example).
+* **Bid Type Review Committee** (optional in some cases) - a hand selected group of people who review certain types of bids.  Right now the types of bids that are reviewed are: classes/panels (aka conference content), and acts - and no other bid type.  They are assigned access discretely, and have access to a special menu.  We can trust them to be capable of using it, and/or asking for help.  They are responsible for reviewing bids of the given type, and providing honest feedback.  They can see each other's feedback.  There is 1 small group for each bid type.  They can see all details of a given bid and persona affiliated with the bid, and some select profile info (contact info, for example).
 
-* **Bid Chairman** - the head of the Bid review committee.  Has all the powers of the committee, and is responsible for a final decision.  Even bids w/out a review committee have a person in charge.  Right now that's Scandal for conference content, Scratch for everything else, but in the long run, it should be delegatable bid type by bid type.  Bid chairs are the ONLY individuals with the power to approve/drop or otherwise change status of bids and to decide what acts are in what shows.
+* **Bid Chairman** - the head of the Bid review committee.  Has all the powers of the committee, and is responsible for a final decision.  Bids without a review committee still have a Bid Chairman.  Right now that's Scandal for conference content, Scratch for everything else, but in the long run, it should be delegatable by bid type.  Bid chairs are the ONLY individuals with the power to approve/drop or otherwise change status of bids and to decide what acts are in what shows.
 
 
 
