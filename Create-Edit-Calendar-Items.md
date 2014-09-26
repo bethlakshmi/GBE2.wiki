@@ -40,6 +40,7 @@ Even nicer (but less strong):  a sortable filterable table
 * _shows_ – have stage manager (1), tech staff (not public, multiple and multiple roles), performers (multiple)
 * _classes_ – have main teacher(s) and assistant teacher(s). We've more often had co-teachers than main/assistant but we've had main assistant relationships a few rare times.
 **BETTY** Isn't that last case (multiple teachers) exactly the situation that "Combos" was created to address?
+**BETTY ANSWER** Yes - so if a teacher is part of the combo that is teaching the class they can edit, or if the teacher is the one person (persona) teaching the class, s/he can edit.
 
 N.B.: The choice to show or not show a contributor type is **not** part of this flow.  Contributor type should be a fixed list with display on/off hidden elsewhere (hard coding is not ideal, but we could easily put it in a table or something that is used only by Scratch or Betty)
 
@@ -58,9 +59,9 @@ N.B.: The choice to show or not show a contributor type is **not** part of this 
 **Alternate paths:**
 
 _Deletion_  
-Step 9: instead of submitting, there is a secondary button for delete.  If an editor attempts to delete an event, they get a confirmation request ("Warning: You are about to delete this event.  This is not undoable").  If the editor confirms, the that incident of the event (that is, the event with that name, time, and location) is completely deleted and cannot be recovered.*  For example, if you delete a volunteer event called "Registration" which has the location "Reg Desk" and takes place from 8:00 a.m. to 12:00 p.m. on Saturday, Feb. 21, 2015, than _only_ that single 4-hour event is deleted.  No other registration shift is effected.
+Step 9: instead of submitting, there is a secondary button for delete.  If an editor attempts to delete an event, they get a confirmation request ("Warning: You are about to delete this event.  This is not recoverable.").  If the editor confirms, the that incident of the event (that is, the event with that name, time, and location) is completely deleted and cannot be recovered.*  For example, if you delete a volunteer event called "Registration" which has the location "Reg Desk" and takes place from 8:00 a.m. to 12:00 p.m. on Saturday, Feb. 21, 2015, than _only_ that single 4-hour event is deleted.  No other registration shift is effected.
 
-*-I thought about a recoverable option, but then realized that we’d have business logic all over the place as people are committed to events, and that is a pain to keep implemented.
+*-Scratch thought about a recoverable option, but then realized that we’d have business logic all over the place as people are committed to events, and that is a pain to keep implemented.  **FROM BETTY ** - please no recovery option.  The 'pain to keep implemented' is absolutely right, and very big.
 
 _Teacher edit (don't need 10/22)_
 
