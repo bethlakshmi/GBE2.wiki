@@ -1,3 +1,5 @@
+**Note:  Scratch did review and edit. There is a Q&A from Scratch and Betty here where they reach agreement.  Ready for development.  Final copy.**
+
 **Privileges:**  Calendar items can be editable, in their entirety, by all heads of staff and their deputees.  We do not need to worry about cross-area editing, this is a small enough group that people can be trusted not to get crazy with other people’s items.
 
 **Sub-privilege:** There are some sub-cases of restricted permissions that can be considered as separate use cases, if this is easier
