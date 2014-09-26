@@ -7,10 +7,10 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * [Display Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) - need ASAP - blocker to other work
   - Extended by - [Show Performers in Show](https://github.com/bethlakshmi/GBE2/wiki/Show-performers-in-Show)
   - Extended by - [Show Teacher/Panel Bios](https://github.com/bethlakshmi/GBE2/wiki/Show-Teacher-Panelist-Bios)
-* [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items) - need ASAP - blocker to other work.
+* [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items) - need ASAP - blocker to other work. - JPK
 * Add/remove acts from shows - covered by [Set status of Acts](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts).  That case can cover this.
 * [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
-* [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items.
+* [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items. - BenignCremator
 * [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special
 * [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)
 * Assign Runners of Items to Items
