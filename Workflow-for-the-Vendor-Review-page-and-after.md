@@ -22,4 +22,4 @@ Some awesome text about the vendors and shopping, plus useful information about 
 **"Company or Business Name"**|**"Company or Business Name"**|**"Company or Business Name"**
 ------------------------------------------|------------------------------------------|------------------------------------------
 Logo they uploaded or our default image if they didn't upload anything. (Logo is linked to "Company website")|Logo they uploaded or our default image if they didn't upload anything. (Logo is linked to "Company website")|Logo they uploaded or our default image if they didn't upload anything. (Logo is linked to "Company website")
-"Description"|"Description"|"Description"
+"Description" (followed by "address" if box is selected)|"Description"(followed by "address" if box is selected)|"Description" (followed by "address" if box is selected)
