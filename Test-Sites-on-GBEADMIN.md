@@ -25,13 +25,45 @@ and find your code, installed, with some bootstrap options and a wsgi config.  U
 
 ` cp /home/gbeadmin/webapps/gbetest/deploy/tmp/wsgi.conf /home/gbeadmin/webapps/gbetest/apache2/conf`
 
-and restart Apache with _restartgbe_.  Then your stack should appear at:
+Also, you need to set the LOGIN REDIRECT in settings.py so that login will take you back to the site.  For any stack, to get login working, sync settings.py (in expo/expo), and edit the line:
 
-**http://gbeadmin.webfactional.com/deploy_stack/some-test**
+` cd /home/gbeadmin/webapps/gbetest/deploy/stack/_some-test_/expo/expo
+vi settings.py`
+
+LOGIN_REDIRECT_URL = '/'
+
+to be
+
+LOGIN_REDIRECT_URL = '/deploy_stack/_some-test_/'
+
+and restart Apache with _restartgbe_.  
+
+Next- make a db - the easy way is to use SQLLite:
+
+`cd /home/gbeadmin/webapps/gbetest/deploy/stack/_some-test_``
+`./manage.py syncdb`
+
+And sync the permissions settings:
+
+?Jon, I know it's gbe_utilities.py rebuild_privileges - but I can't get the syntax for the command....???
+
+Then your stack should appear at:
+
+**http://gbeadmin.webfactional.com/deploy_stack/_some-test_**
 
 BenignCremator have a plan to add get it to copy the config in and restart Apache once some of the other problems are sorted out.
 
 Branch is optional, and without it, the script clones the main branch. Instead of git_url, you can just put git in as an option, then it will use the git url in the config file, which is for GBE2.
+
+# Stacks and User Login
+
+A working stack will allow you to create users.  Newly created user accounts can login, browse around and do stuff, but once they logout, it's hard to login.
+
+Due to a bug in how django login code (not ours, provided by django), the normal login process does not work on a stack.  It *does* work on any instance that is hosted directly off a DNS.  WORKAROUND = Login to the /admin/ of the stack:
+
+http://gbeadmin.webfactional.com/deploy_stack/_some-test_/admin/
+
+
 
 # Other Stack Commands
 
