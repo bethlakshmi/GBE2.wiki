@@ -55,15 +55,6 @@ BenignCremator have a plan to add get it to copy the config in and restart Apach
 
 Branch is optional, and without it, the script clones the main branch. Instead of git_url, you can just put git in as an option, then it will use the git url in the config file, which is for GBE2.
 
-# Stacks and User Login
-
-A working stack will allow you to create users.  Newly created user accounts can login, browse around and do stuff, but once they logout, it's hard to login.
-
-Due to a bug in how django login code (not ours, provided by django), the normal login process does not work on a stack.  It *does* work on any instance that is hosted directly off a DNS.  WORKAROUND = Login to the /admin/ of the stack:
-
-http://gbeadmin.webfactional.com/deploy_stack/_some-test_/admin/
-
-
 
 # Other Stack Commands
 
