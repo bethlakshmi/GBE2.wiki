@@ -18,7 +18,10 @@ The "Brown Paper Settings" contains the authentication information for BPT.  It 
 The "Brown Paper Events" is a table listing all of the BPT event IDs that will be used on the website.  New events can be added by updating this list.  Again, if the table needs to be cleared, take a copy and update afterwards.
 
 ### Pushing changes to the server
-[pushing changes](pushing changes)
+Live Server - [pushing changes](pushing changes) - now that gbeadmin is a live codebase, do this only with consultation with Scratch and Betty.  We should only do for bug fix reasons or major release dates
+
+Test Stacks - - courtesy of Benign Cremator's work with autobuilds.
+
 ### aliases
 some aliases are defined:
 
