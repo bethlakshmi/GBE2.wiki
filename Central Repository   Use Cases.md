@@ -11,8 +11,8 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * Add/remove acts from shows - covered by [Set status of Acts](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts).  That case can cover this.
 * [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
 * [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items. - BenignCremator
-* [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special
-* [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)
+* [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special - Betty can take list template, blocked by schedule items for full implementation.
+* [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)  Betty can take list template, there will be gap in implementation pending scheduling.
 * Assign Runners of Items to Items
 * Volunteer for /Assign volunteers to events
 * Report on Participation
@@ -42,14 +42,14 @@ Actors in the use case sense.  Not the Theater sense.
 * Ad bid/edit existing draft - not this year!
 * Art bid/edit existing draft - not this year!
 * Costume bid/edit existing draft - 12/1/2014
-* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** BETTY WORKING
+* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** 1st Draft Done
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
-* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - blocked by scheduling (need to link bid to schedule item)**
-* [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November, blocked by Volunteer as panelist.
-* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.**
-* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.**
+* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - ** 1/2 done, potential changes anticipated after scheduling.
+* [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November,
+* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.** - Betty will take accept interface.
+* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.** - Betty will add accept ??
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
 * Approve Art - not this year
