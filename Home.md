@@ -20,7 +20,7 @@ The "Brown Paper Events" is a table listing all of the BPT event IDs that will b
 ### Pushing changes to the server
 Live Server - [pushing changes](pushing changes) - now that gbeadmin is a live codebase, do this only with consultation with Scratch and Betty.  We should only do for bug fix reasons or major release dates
 
-Test Stacks - - courtesy of Benign Cremator's work with autobuilds.
+Test Stacks - [Deploy Stacks ](https://github.com/bethlakshmi/GBE2/wiki/Test-Sites-on-GBEADMIN)- courtesy of Benign Cremator's work with autobuilds.
 
 ### aliases
 some aliases are defined:
