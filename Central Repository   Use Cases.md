@@ -42,14 +42,14 @@ Actors in the use case sense.  Not the Theater sense.
 * Ad bid/edit existing draft - not this year!
 * Art bid/edit existing draft - not this year!
 * Costume bid/edit existing draft - 12/1/2014
-* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** 1st Draft Done
+* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** Tested - needs Review (Scratch)
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
-* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - ** 1/2 done, potential changes anticipated after scheduling.
+* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - ** Tested, needs review (Scratch) - may need refactor with Scheduling.
 * [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November,
-* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - blocked by scheduling, need to link performers to scheduled show.** - Betty will take accept interface.
-* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.** - Betty will add accept ??
+* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - ** - 1st Draft ready, needs refactor with Scheduling
+* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.** - Tested, ready for Review (Scratch)
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
 * Approve Art - not this year
