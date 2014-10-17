@@ -23,9 +23,9 @@ Even nicer (but less strong):  a sortable filterable table
 3 – Table must include:
 -	Title (not unique)
 -	Location
--	Date/Time
--	Duration (nice to have)
--	Type
+-	Date/Time - Date pick = weekday (not date, i.e. - Friday, Saturday, Sunday), Time is HH:mm
+-	Duration (nice to have) - want it editable (edit in gbe_Event) - agreed: all scheduled instances of event have the same duration.
+-	Type - class, panel, show, etc.
 
 4 – Editor selects the Title of the event s/he wants to edit.
 
