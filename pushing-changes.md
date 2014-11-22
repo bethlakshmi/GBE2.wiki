@@ -15,11 +15,11 @@ Some notes, need much revision.
 For a whole copy from git-drop:
 
      'cp -r git-drop/GBE2/expo/ webapps/gbetest/'
-     'cp old-site/settings.py.bak webapps/gbetest/expo/expo/settings.py'
+     'cp old-site/settings.new webapps/gbetest/expo/expo/settings.py'
 
 
 ** Note: if you want to copy in bulk with cp -r you must ensure that you preserve the server copy of settings.py 
-
+ settings.new is the settings as of 11/22/2014
 * now that you have got all of the files from the repo and into position, and you have the virtual environment running, it is necessary to run manage.py's collectstatic target to gather static files into the public directory. Run this command set:
 
     django
