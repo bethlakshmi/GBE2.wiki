@@ -6,11 +6,11 @@ The volunteering process is in three parts, when viewed from the potential volun
 
 1) In order to volunteer, someone must be registered.  They submit an _Offer to be a Volunteer_.  The offer collects some basic data on the potential volunteers skills, availabilities, and preferences.  _Detailed below_
 
-_2) After the form is successfully submitted, there is an acknowledgement message.  This could either be emailed to them or just an exit screen.  The jist of the message is 'Thanks for volunteering.  The Volunteer Coordinator is going to see what we have that matches your availability, skills, and interests, and we'll get back to you in X to Y days"._
+2) After the form is successfully submitted, there is an acknowledgement message.  This could either be emailed to them or just an exit screen.  The jist of the message is 'Thanks for volunteering.  The Volunteer Coordinator is going to see what we have that matches your availability, skills, and interests, and we'll get back to you in X to Y days".
 
 2a) We email a copy of the submitted form to the submitter for their records (_optional_)
 
-_3) Some time later, the volunteer gets a message saying they've been assigned to one or more shifts and to check their personal home page for details.  If there is a conflict or they need to reschedule, please contact the appropriate department head (listed with the volunteer shift) and the Volunteer Coordinator.  **N.B.** Volunteers do not have to approve (or "opt in") their shifts.  The assumption is we've assigned them to something that they like, are qualified for, and which fits their schedule preferences._
+3) Some time later, the volunteer gets a message saying they've been assigned to one or more shifts and to check their personal home page for details.  If there is a conflict or they need to reschedule, please contact the appropriate department head (listed with the volunteer shift) and the Volunteer Coordinator.  **N.B.** Volunteers do not have to approve (or "opt in") their shifts.  The assumption is we've assigned them to something that they like, are qualified for, and which fits their schedule preferences.
 
 **A volunteer cannot 'unsubscribe' from a shift.  Like performers, they need to contact a manager to get out of a shift once they've been assigned to one.**
 
@@ -30,9 +30,11 @@ The information gathered is:
 **Question 4** How many shifts do you want to work (shifts are typically 4-5 hours long)? <BR />
 **Answer 4** _pulldown menu_: 1 to 8 shifts.
 
-**Question 5** When are you available to work? Check as many as apply. <BR />
+**Question 5** When are you available to work? Check as many as apply. _Morning_ is generally 8:00 a.m. to 1 p.m.; _Afternoon_ is noon until about 5:00 p.m.; _Night_ is around 5:00 p.m. until 11:00 p.m.; and _Late Night_ is generally 10:00 p.m. until 2:00 a.m.<BR />
 **Answer 5** _check boxes_; **options:** 
-* Thursday evening; 
+* Thursday afternoon;
+* Thursday night;
+* Thursday late night; 
 * Friday morning; 
 * Friday afternoon; 
 * Friday night; 
@@ -49,13 +51,13 @@ The information gathered is:
 
 **Question 6** What areas interest you in particular (check up to 4)? <BR />
 **Answer 6** _check boxes_; **options:**  
-* Registration; 
-* Security/usher; 
+* Registration/Information; 
+* Security/Usher; 
 * Stage crew; 
 * Stage Management; 
 * Conference Staff; 
-* Tech crew; 
-* Vendor room; 
+* Tech crew (lighting or sound); 
+* Vendor room/Merch table; 
 * Costume Exhibit; 
 * Art Show
 
@@ -98,6 +100,9 @@ We need to create a privilege setting that allows a user to see and comment on t
 * Audio Crew (Mike Bergman)
 * Scratch
 * Volunteer Coordinator (TBD)
+_NEW_ * Vendor Room (TBD)
+_BB_ - Do we want to add "Drop-in Classes" here? Mina pretty much manages her own staffing needs.
+
 
 _This is list is for reference only_ The **action item** is to create a privilege that, once assigned to a user, allows that user to see and comment upon any given volunteer.
 
