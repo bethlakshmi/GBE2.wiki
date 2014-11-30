@@ -14,7 +14,7 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 * [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special - DONE
 * [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)  Betty can take list template, there will be gap in implementation pending scheduling.
 * Assign Runners of Items to Items
-* Volunteer for /Assign volunteers to events
+* Volunteer for /Assign volunteers to events - https://github.com/bethlakshmi/GBE2/wiki/Volunteer-Handling - Betty writing more... need ASAP
 * Report on Participation
 * [Display Personal Schedule](https://github.com/bethlakshmi/GBE2/wiki/Display-personalized-schedule-commitments)
 
