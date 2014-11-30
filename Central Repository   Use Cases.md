@@ -4,14 +4,14 @@ It started as "Schedule Use Cases" and has grown to "Use cases most focused on 1
 **Second draft:**  Betty is building out list of use cases with a focus on 10/22 priority and letting Scratch review and edit.  Cross referenced to to-do list [here](https://docs.google.com/spreadsheets/d/1cGsnlU9MqoqRiWfKsSm1_zsN3NGfj7z8R8g0MzbMOqU/edit#gid=0) in GoogleDocs (if you don't have access, request will get routed to Betty).
 
 # Scheduling Cases
-* [Display Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) - need ASAP - blocker to other work
-  - Extended by - [Show Performers in Show](https://github.com/bethlakshmi/GBE2/wiki/Show-performers-in-Show) - Betty - making template and using Shows from model, while waiting for schedule
+* [Display Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-items) - DONE
+  - Extended by - [Show Performers in Show](https://github.com/bethlakshmi/GBE2/wiki/Show-performers-in-Show) - DONE
   - Extended by - [Show Teacher/Panel Bios](https://github.com/bethlakshmi/GBE2/wiki/Show-Teacher-Panelist-Bios)
-* [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items) - need ASAP - blocker to other work. - JPK
-* Add/remove acts from shows - covered by [Set status of Acts](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts).  That case can cover this.
-* [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - need November.
+* [Create/Edit Calendar Items](https://github.com/bethlakshmi/GBE2/wiki/Create-Edit-Calendar-Items) - need ASAP - blocker to other work. - JPK - basics done, needs work to extend for Show/Class/GenericEvent specific details
+* Add/remove acts from shows - covered by [Set status of Acts](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts).  DONE
+* [Schedule Classes & Panels](https://github.com/bethlakshmi/GBE2/wiki/Schedule-Classes) - JPK - working with Creat/Edit Calendar Items
 * [Display Calendar Grid](https://github.com/bethlakshmi/GBE2/wiki/Display-Calendar-Grid) - need 10/22 - need earlier if it's a blocker to Display Calendar items or Create/Edit calendar items. - BenignCremator
-* [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special - Betty can take list template, blocked by schedule items for full implementation.
+* [List of Items](https://github.com/bethlakshmi/GBE2/wiki/Show-List-of-Items) - show, conference, volunteer, special - DONE
 * [List of Bios for Conference](https://github.com/bethlakshmi/GBE2/wiki/Show-Bios-For-Conference)  Betty can take list template, there will be gap in implementation pending scheduling.
 * Assign Runners of Items to Items
 * Volunteer for /Assign volunteers to events
@@ -42,14 +42,14 @@ Actors in the use case sense.  Not the Theater sense.
 * Ad bid/edit existing draft - not this year!
 * Art bid/edit existing draft - not this year!
 * Costume bid/edit existing draft - 12/1/2014
-* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** Tested - needs Review (Scratch)
+* **[Volunteer as panelist](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use cases 1 and 2 - before 10/22** DONE
 * Delete Draft - when time allows, OK to slip to after GBE 2015.
 
 ## Review:
-* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - ** Tested, needs review (Scratch) - may need refactor with Scheduling.
-* [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November,
-* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, **Accept needed before 10/22 - ** - 1st Draft ready, needs refactor with Scheduling
-* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.** - Tested, ready for Review (Scratch)
+* [Review & Accept Classes](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Accept-Classes) - review is done, **Accept needed before 10/22 - ** DONE
+* [Review and Accept Presenters (classes or panels)](https://github.com/bethlakshmi/GBE2/wiki/Volunteer-as-panelist-%28or-teacher%29) - use case 3 - November, can delay to Dec.
+* [Set Act Status](https://github.com/bethlakshmi/GBE2/wiki/Review-&-Set-Status-of-Acts) - review is has [https://github.com/bethlakshmi/GBE2/issues/110][some minor changes] still to be done, DONE
+* **Approve Vendors - ASAP - Use case is in a issue ticket, being worked by JPK.** - DONE
 * Approve Ads - not this year
 * Approve Costumes - 12/1/2014 - similar thread to vendors?
 * Approve Art - not this year
