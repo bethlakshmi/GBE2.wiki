@@ -6,11 +6,11 @@ The volunteering process is in three parts, when viewed from the potential volun
 
 1) In order to volunteer, someone must be registered.  They submit an _Offer to be a Volunteer_.  The offer collects some basic data on the potential volunteers skills, availabilities, and preferences.  _Detailed below_
 
-2) After the form is successfully submitted, there is an acknowledgement message.  This could either be emailed to them or just an exit screen.  The jist of the message is 'Thanks for volunteering.  The Volunteer Coordinator is going to see what we have that matches your availability, skills, and interests, and we'll get back to you in X to Y days".
+_2) After the form is successfully submitted, there is an acknowledgement message.  This could either be emailed to them or just an exit screen.  The jist of the message is 'Thanks for volunteering.  The Volunteer Coordinator is going to see what we have that matches your availability, skills, and interests, and we'll get back to you in X to Y days"._
 
 2a) We email a copy of the submitted form to the submitter for their records (_optional_)
 
-3) Some time later, the volunteer gets a message saying they've been assigned to one or more shifts and to check their personal home page for details.  If there is a conflict or they need to reschedule, please contact the appropriate department head (listed with the volunteer shift) and the Volunteer Coordinator.  **N.B.** Volunteers do not have to approve (or "opt in") their shifts.  The assumption is we've assigned them to something that they like, are qualified for, and which fits their schedule preferences.
+_3) Some time later, the volunteer gets a message saying they've been assigned to one or more shifts and to check their personal home page for details.  If there is a conflict or they need to reschedule, please contact the appropriate department head (listed with the volunteer shift) and the Volunteer Coordinator.  **N.B.** Volunteers do not have to approve (or "opt in") their shifts.  The assumption is we've assigned them to something that they like, are qualified for, and which fits their schedule preferences._
 
 **A volunteer cannot 'unsubscribe' from a shift.  Like performers, they need to contact a manager to get out of a shift once they've been assigned to one.**
 
@@ -68,14 +68,16 @@ The information gathered is:
 **Question 9** <BR />
 **Answer 9** Tell us a little about your background and experience.  Please let us know about any skills that you have which might help us decide where to assign you. _Open text field_
 
+BB - all of this is done now.
+
 ## The Volunteer Coordinator's Perspective:
 
 The Volunteer Coordinator gets two notifications when an _Offer to be a Volunteer_ Form has been successfully submitted:
-* An copy of the completed form is emailed to a specified address at the time of completion
-* Whenever the Volunteer Coordinator logs in, he will see "You have new volunteers" on his personal home page.
+_* An copy of the completed form is emailed to a specified address at the time of completion_
+_* Whenever the Volunteer Coordinator logs in, he will see "You have new volunteers" on his personal home page._
 
 The Volunteer Coordinator has the following options to respond to the submitted form:
-
+BB - all this needs to be done.
 * Delete it (useful for incomplete, garbage, bogus, or duplicate forms)
 * Edit it (go in and change the answers as though the Volunteer Coordinator is the original submitter)
 * Contact the potential volunteer (this is done through email and does not require additional functionality from the site)
@@ -87,7 +89,7 @@ Name / Email / Hotel? / # of Shifts Desired / Availability / Interests / Conflic
 My suggestion is that there are radio buttons at the beginning (left end) of every entry.  The Volunteer Coordinator can select an individual line item and then select one of two buttons at the top of the page: **Edit** or **Delete**
 
 ##Seeing the Volunteer List
-We need to create a privilege setting that allows a user to see and comment on the Volunteer list.  Once this is done, Scratch can figure out who gets this privilege.  Off the top of my head, it's department heads, so:
+We need to create a privilege setting that allows a user to see and comment on the Volunteer list (Volunteer Reviewers).  Once this is done, Scratch can figure out who gets this privilege.  Off the top of my head, it's department heads, so:
 * Registration (Betty)
 * Security (Seth)
 * Conference (Scandal)
@@ -110,7 +112,9 @@ Volunteer shifts have the following attributes:
 * **Start Time** I prefer A.M./P.M. to military time.  If we want, this can be a pulldown menu with times on the half-hour.
 * **Duration** in hours with the ability to recognize and understand 1/2 hours as decimals (i.e., if I put in "2" it knows that the end time is two hours from the start time.  If I enter "3.5" it knows the end time is three and one half hours from the start time).  This can be a simple text field or a pulldown menu with whole and half increments from 0.5 to 8.0 inclusive (i.e., 0.5; 1; 1.5; 2; 2.5; 3 ... 7; 7.5; 8)
 * **Location** I'm happy to have this be a pulldown menu so we can standardize terminology and spelling, but I'm concerned that I won't be able to give a comprehensive list in advance.  Unforeseen things come up for volunteer shifts.  Off the top of my head, the list is: _Classrooms; Crispus Attucks; Haym Solomon; Main Theater; Merch Table; Registration Desk; Paul Revere; Pool; Vendor Hall_ some of these could be omitted for ease of use (i.e., the "Merch Table" is in the "Vendor Hall"; both "Crispus Attucks" and "Haym Solomon" are a subset of "Classrooms"). 
-* **Max. Volunteers** The most number of users who can be assigned to this shift.  There should be an easy, visual way, to quickly tell which shifts are full when looking at the schedule (I'd suggest the text is greyed out).  **If the Volunteer Coordinator tries to assign a volunteer to a shift that is already full** he gets a warning which says "This shift is already full.  Are you sure you want to assign this person?" with an "OK" and a "Cancel" button.  "OK" will assign the user to the shift over the maximum; "Cancel" will abort the process.
+_* **Max. Volunteers** The most number of users who can be assigned to this shift.  There should be an easy, visual way, to quickly tell which shifts are full when looking at the schedule (I'd suggest the text is greyed out).  **If the Volunteer Coordinator tries to assign a volunteer to a shift that is already full** he gets a warning which says "This shift is already full.  Are you sure you want to assign this person?" with an "OK" and a "Cancel" button.  "OK" will assign the user to the shift over the maximum; "Cancel" will abort the process._
+
+BB- the challenge is this Max Volunteers - we don't have a field for that right now.
 
 _More to come_
 
