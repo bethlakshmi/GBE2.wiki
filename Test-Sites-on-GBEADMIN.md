@@ -25,7 +25,7 @@ and find your code, installed, with some bootstrap options and a wsgi config.  U
 
 ` cp /home/gbeadmin/webapps/gbetest/deploy/tmp/wsgi.conf /home/gbeadmin/webapps/gbetest/apache2/conf`
 
-Also, you need to set the LOGIN REDIRECT in settings.py so that login will take you back to the site.  For any stack, to get login working, sync settings.py (in expo/expo), and edit the line:
+Also, you need to set the LOGIN REDIRECT in local_settings.py  so that login will take you back to the site.  For any stack, to get login working, sync settings.py (in expo/expo), and edit the line:
 
 ` cd /home/gbeadmin/webapps/gbetest/deploy/stack/_some-test_/expo/expo
 vi settings.py`
@@ -35,6 +35,13 @@ LOGIN_REDIRECT_URL = '/'
 to be
 
 LOGIN_REDIRECT_URL = '/deploy_stack/_some-test_/'
+
+Then set the Static url and root to use a separate location than the production site:
+
+STATIC_ROOT = '/home/gbeadmin/webapps/gbeteststatic/_some-test_/'
+STATIC_URL = '/static/_some-test_/'
+
+NOTE:  The static root must be within gbeteststatic - that's how the server is configured.
 
 and restart Apache with _restartgbe_.  
 
