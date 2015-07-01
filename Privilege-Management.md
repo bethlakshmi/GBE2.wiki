@@ -8,11 +8,19 @@ You will see a section for "Groups" and a list of groups that you can add (or re
 
 Current groups are:
 * Act Reviewers
+* Act Coordinator
 * Class Reviewers
-* Ticketing - Admin
-* Vendor Reviewers
+* Class Coordinator
 * Volunteer Reviewers
-
+* Volunteer Coordinator
+* Vendor Reviewers
+* Vendor Coordinator
+* Scheduling Mavens
+* Tech Crew
+* Ticketing - Admin
+* Ticketing - Edit Item
+* Ticketing - Transactions
+* Registrar
 
 ###Background
 
