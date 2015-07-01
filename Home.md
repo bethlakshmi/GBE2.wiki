@@ -57,19 +57,3 @@ Bridge 483032
 
 This conference bridge will work if Betty is on, it's her bridge.  The moderator code is held by her, so if someone else is moderating, we need a different bridge on an ad hoc basis.
 
-## June 1st goal:
-
-- volunteer form (see volunteer page on wiki)
-- ticket sales for attendance related tickets (not act submit)
-- registration for site, & make a profile
-- suggest a topic for panels, classes (2 text fields - title, description) - no registration
-- vendor signup form & payment
-
-
-**- non-functional**
-  - have a test site and a live site in a2hosted
-  - process/script that anyone can run to get from Git to test, and Git to production
-
- 
-
-
