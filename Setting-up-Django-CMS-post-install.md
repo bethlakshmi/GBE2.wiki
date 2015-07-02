@@ -30,5 +30,5 @@ When first loading GBE you will get - when hitting "http://yourserver/"
 
 - if DEBUG = False - an error:
 
- [testy][[images/landing_page_error.png|width=300px]]
-![testy](images/landing_page_error.png)
+.right[[[images/landing_page_error.png|width=300px]]]
+.right[![testy](images/landing_page_error.png)]
