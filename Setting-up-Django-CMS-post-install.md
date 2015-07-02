@@ -30,4 +30,4 @@ When first loading GBE you will get - when hitting "http://yourserver/"
 
 - if DEBUG = False - an error:
 
- [[images/landing_page_error.png]]
+ [[Raw landing page | images/landing_page_error.png]]
