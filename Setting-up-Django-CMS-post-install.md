@@ -29,6 +29,5 @@ When first loading GBE you will get - when hitting "http://yourserver/"
 - if in DEBUG - a Django CMS welcome page that implies nothing in GBE exists.  If you great the first page, you'll get the familiar GBE look and feel
 
 - if DEBUG = False - an error:
-
-.right[[[images/landing_page_error.png|width=300px]]]
-.right[![testy](images/landing_page_error.png)]
+![testy][[images/landing_page_error.png|width=300px]]
+![testy](images/landing_page_error.png)
