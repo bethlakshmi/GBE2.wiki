@@ -69,13 +69,22 @@ The placement, width and spacing around the banner are fixed, they are stored in
     * Alt Text - shows up if the image is broken or the browser can't render it
     * The More ... section - has some cool stuff on linking the picture to things
     * The sizing stuff works, but I've had troubles with some forms of alignment - test this section carefully and talk to Betty if it doesn't work.
-* Choose an image with the magnifying glass... this will take you to the Filer...
+* Choose an image with the magnifying glass... this will take you to the Filer... (see below) - create folders as you like and add the picture for the page banner.  Select it, and it will be populated on the Image add window.
+* Save the Image window and the new Banner appears.
+
+
 
 ### Using Filer
 
- 
+The filer tool is a cross-site file organizing tool.  It creates a storage system in the file system of the site that transcends any given page, so images and other stuff stored through filer can be accessible in any page, and with different settings layered on it.
 
-* In Banner - Create Filer
+As described in "Make a Header" - Filer can be accessed through page content by adding what you want to a page.
+
+It can ALSO be accessed through the Admin:
+* go to Adminisitration... in the top banner
+* go to Filer->Folders and you'll see the same stuff shown here:
+
+* I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners.
 
 ### Make a Footer
 
