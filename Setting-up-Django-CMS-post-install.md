@@ -121,3 +121,4 @@ It can ALSO be accessed through the Admin:
     * To see changes, you should publish the draft - it won't cycle normally in the edit mode.
 * Add GoFundMe - in the left-most column (33%) it's GBE Plugins -> Go Fund Me Widget
 * Add Email signup - same deal - GBE Plugins -> Subscribe to Email
+    * Also - add a text item with any instructions - I added both a style item and text to show a way of forcing text styles w/out editing source code.
