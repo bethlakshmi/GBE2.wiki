@@ -84,8 +84,23 @@ It can ALSO be accessed through the Admin:
 * go to Adminisitration... in the top banner
 * go to Filer->Folders and you'll see the same stuff shown here:
 
-* I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners.
+* I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners, Howard Award Winners for the slideshow.
 
 ### Make a Footer
 
+* Go to the footer section in the structure view
+* For text - use the content selection icon to choose Generic --> Text
+* Paste in Footer Text.
+* NOTE the footer text is white on white so it won't show up on a white background.  Save it and check the text on the content view.
 
+### The Text Editor
+
+* Can edit text within the space of the Div it's stuck in.
+* "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
+* there are 3 styles (can be seen in the content type General->Styles) that can be used with the source of the text editor as classes:
+   * 20th Century Poster - the funky art deco text in large size
+   * Large, Plain font - the large plain font subtext used as subheaders in the original site
+   * Regular Text - the small text used as normal text throughout the original site.
+* divs, sections, and paragraphs can be layered in this and styled - for an example, see the BIG_BLOCK content in the Home page.
+* the reverse "L" looking button next to "CMS Plugins" is great for seeing layout within the block of text
+* some (not all) other Django-CMS stuff can be put in here - images do work now that I added styling for alignment.  I recommend using the Filer Image sizing stuff instead of trying to do it yourself.
