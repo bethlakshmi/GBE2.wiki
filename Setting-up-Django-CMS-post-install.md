@@ -46,7 +46,36 @@ This is here because there is no landing page - once a landing page is created, 
 * Add a Page - name it whatever you like, give it a slug, Save it 
 * Go to that page - you may need to hit refresh
 
+### Editing a Page
+* Go into Edit mode (on the top bar, switch from "Live" to Draft)
+* Edit the Structure (Structure|Content is in the top bar in edit mode)
+* You'll see three sections - these are controlled by the base Django template that the developers can edit.  
+* The sections are:
+  * Banner - grey in color - appears on every page, unless we create a special template in our gbe pages that omit it.
+  * Big_Block - where flexible content can go.  Notice that it's BLACK - showing that the content changes for each page.
+  * Footer - grey in color - appears on every page, unless we create a special template in our gbe pages that omit it. 
+
+* There are two basic templates that Betty set up - Big Block of Text and Three Columns - we can make more if other layouts are useful - it's pretty easy.  Templates control everything HTML-related that CAN'T be edited in Django-CMS
+
 ### Make a Header
+The placement, width and spacing around the banner are fixed, they are stored in a CSS file that isn't editable... yet.  But anything can go in there.
+
+* Go to the Banner section on ANY page 
+* Use the icon on the far right to add content
+* To add a picture - select Filer --> Image
+* The Image Window that pops up controls settings for **this** image being rendered in **this** place.  In this case, that's on every page... but for content that is unique to the page, it would only happen on a single page.
+* Enter choices here, of note:
+    * Caption Text - is the hover box on top of the image
+    * Alt Text - shows up if the image is broken or the browser can't render it
+    * The More ... section - has some cool stuff on linking the picture to things
+    * The sizing stuff works, but I've had troubles with some forms of alignment - test this section carefully and talk to Betty if it doesn't work.
+* Choose an image with the magnifying glass... this will take you to the Filer...
+
+### Using Filer
+
+ 
+
+* In Banner - Create Filer
 
 ### Make a Footer
 
