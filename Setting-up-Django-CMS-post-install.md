@@ -72,7 +72,14 @@ The placement, width and spacing around the banner are fixed, they are stored in
 * Choose an image with the magnifying glass... this will take you to the Filer... (see below) - create folders as you like and add the picture for the page banner.  Select it, and it will be populated on the Image add window.
 * Save the Image window and the new Banner appears.
 
+### Make a Footer
 
+* Go to the footer section in the structure view
+* For text - use the content selection icon to choose Generic --> Text
+* Paste in Footer Text.
+* NOTE the footer text is white on white so it won't show up on a white background.  Save it and check the text on the content view.
+
+Having made the footer and the banner is a good time to save the draft and possibly publish.
 
 ### Using Filer
 
@@ -86,14 +93,9 @@ It can ALSO be accessed through the Admin:
 
 * I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners, Howard Award Winners for the slideshow.
 
-### Make a Footer
 
-* Go to the footer section in the structure view
-* For text - use the content selection icon to choose Generic --> Text
-* Paste in Footer Text.
-* NOTE the footer text is white on white so it won't show up on a white background.  Save it and check the text on the content view.
 
-### The Text Editor
+### The Text Editor & Styles
 
 * Can edit text within the space of the Div it's stuck in.
 * "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
@@ -104,3 +106,18 @@ It can ALSO be accessed through the Admin:
 * divs, sections, and paragraphs can be layered in this and styled - for an example, see the BIG_BLOCK content in the Home page.
 * the reverse "L" looking button next to "CMS Plugins" is great for seeing layout within the block of text
 * some (not all) other Django-CMS stuff can be put in here - images do work now that I added styling for alignment.  I recommend using the Filer Image sizing stuff instead of trying to do it yourself.
+
+## Make the Home page
+
+* Create 2 columns with the Multi-grid tool - make one 66% and one 33%
+* Put a text item in each column
+* Paste the blocks of text from the left and right columns into their appropriate places - most of the styling will stay, I had to add a padding of 10px to the text to better align the spacing.
+* Create Slideshow:
+    * Go to Generic -> Slider
+    * Create a Folder for the pictures in the slideshow - all pictures must be in the same folder
+    * Upload the pictures - all pictures can be done at the same time, but you can come back and add to the folder (through Filer in administration) later.
+    * Pick the folder (note the arrow button next to the folder name)
+    * Enter title, size, rules about how it will cycle, etc.
+    * To see changes, you should publish the draft - it won't cycle normally in the edit mode.
+* Add GoFundMe - in the left-most column (33%) it's GBE Plugins -> Go Fund Me Widget
+* Add Email signup - same deal - GBE Plugins -> Subscribe to Email
