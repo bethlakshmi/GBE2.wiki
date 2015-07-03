@@ -33,4 +33,21 @@ When first loading GBE you will get - when hitting "http://yourserver/"
 
 This is here because there is no landing page - once a landing page is created, the problem will stop.
 
+## Create Home Page & initial setup
+
+* Login as the super user or any user with edit permissions on django-cms 
+* Go to <site>/?edit
+* Select www.example.com --> Administration
+* In the sidebar, go to "Sites"
+* change www.example.com to the Burlesque Expo domain and give it the name.
+* www.example.com changes to The Great Burlesque Expo 
+
+* Go to Pages in the sidebar
+* Add a Page - name it whatever you like, give it a slug, Save it 
+* Go to that page - you may need to hit refresh
+
+### Make a Header
+
+### Make a Footer
+
 
