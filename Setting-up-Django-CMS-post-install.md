@@ -122,3 +122,18 @@ It can ALSO be accessed through the Admin:
 * Add GoFundMe - in the left-most column (33%) it's GBE Plugins -> Go Fund Me Widget
 * Add Email signup - same deal - GBE Plugins -> Subscribe to Email
     * Also - add a text item with any instructions - I added both a style item and text to show a way of forcing text styles w/out editing source code.
+
+
+## About us pages:
+
+Page: Information - used to be the "About Us" header in the menu - using a header to navigate to a page is no longer available.
+
+* 1 big text box
+
+Page: Get In Touch
+
+* 2 columns in multigrid, 50% each
+   * 1st column is the "Drop a Line" plug in
+   * 2nd column is the "Subscribe Email" plug in
+   * For fun, I added - Follow us on facebook - a plugin I made, because it was easy.  It lets people subscribe/unsubscribe to our business.  It's freaky in that if you are following already, it shows a checkmark and let's you toggle on and off.
+
