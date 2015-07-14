@@ -137,3 +137,18 @@ Page: Get In Touch
    * 2nd column is the "Subscribe Email" plug in
    * For fun, I added - Follow us on facebook - a plugin I made, because it was easy.  It lets people subscribe/unsubscribe to our business.  It's freaky in that if you are following already, it shows a checkmark and let's you toggle on and off.
 
+## Roll of Winners:
+
+Easily our most intense page.
+
+The page is a series of:
+- multi-column plug ins - 1 multi-column plugin is 1 row.
+- 2 columns per plug in - alternating - the first row is 33%/66%, the next row is 66%/33% - I did fool around with some padding in CSS to make sure there was useful whitespace.  That won't be editable easily, but the style element is a good wrapper through which a div with padding and margins can be inserted to achieve a similar effect.  If there is too MUCH padding/margins, let Betty know and we can tweak the white space.
+- narrow column is a header (style = 20th century poster font), and text box
+- fat column is the tuned betty fork of image gallery
+- at the bottom of the page, things get freakier - a video is embedded on the second to last "row" (ie multi-column unit), and a snippet is used to insert the facebook content injection.  Snippets are pretty dangerous - they provide the vehicle for a XSS attack because the user can literally post ANYTHING.  Before we open this up to more than Scratch + devs, we should seriously think about whether this is worth it.
+
+## Galleries - especially the Betty Fork
+
+The Image Gallery we're using is a customized version of a public image gallery.  They claimed to offer "styles" (ie, class tags added to the html it generates) but then the template for the plugin didn't follow through.  Betty did quite a lot of tuning to make the styles appear as desired, and also to provide things like hover text.  Because of that, more tuning in this is pretty easy, because the fork is already set up.
+
