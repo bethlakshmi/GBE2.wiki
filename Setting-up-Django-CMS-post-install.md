@@ -64,6 +64,9 @@ The placement, width and spacing around the banner are fixed, they are stored in
 * Use the icon on the far right to add content
 * To add a picture - select Filer --> Image
 * The Image Window that pops up controls settings for **this** image being rendered in **this** place.  In this case, that's on every page... but for content that is unique to the page, it would only happen on a single page.
+
+[[images/Image Window.png|width=400px]]
+
 * Enter choices here, of note:
     * Caption Text - is the hover box on top of the image
     * Alt Text - shows up if the image is broken or the browser can't render it
