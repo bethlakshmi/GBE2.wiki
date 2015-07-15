@@ -39,10 +39,10 @@ Process for setting up a new subdomain & site:
 
  - the list can be made in the lists area - to get parameters below, make an enrollment form of the type "super slick" and harvest the data from there - the URL, User, and APP ID will all be there.  They are part of the form 
 post:
-    * In the upper left there's 3 horizontal lines - click and select Lists
-    * Make a new list, or if you are using the burlesque expo mail chimp, you could reuse site test as a list, I planned that to be a no-use list that we use for testing, but if you use it, realize that multiple installs could be using it.
-    * Choose your list, Choose Signup Forms, Choose Embedded Forms, Choose Super Slim
-    * Look at the embedded code - everything you need is in this line:
+      * In the upper left there's 3 horizontal lines - click and select Lists
+      * Make a new list, or if you are using the burlesque expo mail chimp, you could reuse site test as a list, I planned that to be a no-use list that we use for testing, but if you use it, realize that multiple installs could be using it.
+      * Choose your list, Choose Signup Forms, Choose Embedded Forms, Choose Super Slim
+      * Look at the embedded code - everything you need is in this line:
 
 > <form action="//**[MC_API_URL]**/subscribe/post?u=**[MC_API_USER]**&amp;id=**[MC_API_ID]**" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
 
