@@ -29,6 +29,7 @@ When first loading GBE you will get - when hitting "http://yourserver/"
 - if in DEBUG - a Django CMS welcome page that implies nothing in GBE exists.  If you great the first page, you'll get the familiar GBE look and feel
 
 - if DEBUG = False - an error:
+
 [[images/landing_page_error.png|width=400px]]
 
 This is here because there is no landing page - once a landing page is created, the problem will stop.
@@ -100,13 +101,16 @@ It can ALSO be accessed through the Admin:
 [[images/Filer Basic Window.png|width=600px]]
 
 * I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners, Howard Award Winners for the slideshow.
+* Items can be copied, moved between folders and other operations with the pulldown at the top of any folder and the use of checkmarks.  The red X is the delete.  Click on the item to get the details you can edit.
+* There is also the idea of "Thumbnails" in the sidebar.  Theoretically one can set a thumbnail type (say 200X200 px) and then use it when adding an Image to set a standard setting of how to thumbnail it in a given place.  I haven't played with this enough to feel confident.
 
 
 ### The Text Editor & Styles
 
 Accessible when you select "Text" within any content holding block.
-![Text Editor](images/TextEditor.png)
+
 [[images/TextEditor.png|width=600px]]
+[Expand this](images/TextEditor.png)
 
 * Can edit text within the space of the Div it's stuck in.
 * "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
@@ -152,9 +156,14 @@ Page: Get In Touch
 
 Easily our most intense page.
 
+[[images/RollofWinnersStructure.png|width=600px]]
+
 The page is a series of:
 - multi-column plug ins - 1 multi-column plugin is 1 row.
 - 2 columns per plug in - alternating - the first row is 33%/66%, the next row is 66%/33% - I did fool around with some padding in CSS to make sure there was useful whitespace.  That won't be editable easily, but the style element is a good wrapper through which a div with padding and margins can be inserted to achieve a similar effect.  If there is too MUCH padding/margins, let Betty know and we can tweak the white space.
+
+[[images/Multicolumns.png|width=600px]]
+
 - narrow column is a header (style = 20th century poster font), and text box
 - fat column is the tuned betty fork of image gallery
 - at the bottom of the page, things get freakier - a video is embedded on the second to last "row" (ie multi-column unit), and a snippet is used to insert the facebook content injection.  Snippets are pretty dangerous - they provide the vehicle for a XSS attack because the user can literally post ANYTHING.  Before we open this up to more than Scratch + devs, we should seriously think about whether this is worth it.
