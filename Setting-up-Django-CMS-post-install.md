@@ -109,8 +109,7 @@ It can ALSO be accessed through the Admin:
 
 Accessible when you select "Text" within any content holding block.
 
-[[images/TextEditor.png|width=600px]]
-[Expand this](images/TextEditor.png)
+[[images/TextEditor.png|width=600px]](images/TextEditor.png)
 
 * Can edit text within the space of the Div it's stuck in.
 * "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
@@ -172,3 +171,22 @@ The page is a series of:
 
 The Image Gallery we're using is a customized version of a public image gallery.  They claimed to offer "styles" (ie, class tags added to the html it generates) but then the template for the plugin didn't follow through.  Betty did quite a lot of tuning to make the styles appear as desired, and also to provide things like hover text.  Because of that, more tuning in this is pretty easy, because the fork is already set up.
 
+Galleries are:
+
+* In the content/structure area and can be added to any page.
+* In the Admin sidebar and can be edited independantly of any given insertion into a page.
+
+When inserting into a page, the first popup lets the user pick:
+
+[[images/Gallery1.png|width=600px]]
+
+1 - The gallery they want
+2 - The type used to display it.  Adding a display type is pretty easy.  Customizing it to display nicely with CSS is the hard part.  I've updated the HTML creation so that nearly every element includes a class="<chosen type>" attribute.  This lets us add customizations that we like pretty easily - but there is still a CSS upload.
+
+When no gallery is available, or a new gallery is desired, the "+" is a good option.  It'll popup the next screen:
+
+[[images/Gallery2.png|width=600px]]
+
+Much of the info on this page - title, dates, location - are all displayed, but may not be desirable.
+
+Every gallery is linked 1 to 1 with a folder.  I haven't tried putting together nexted folkds  
