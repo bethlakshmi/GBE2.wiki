@@ -46,7 +46,7 @@ post:
 
 > <form action="//**[MC_API_URL]**/subscribe/post?u=**[MC_API_USER]**&amp;id=**[MC_API_ID]**" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
 
-Get the bolded values and reuse in step 8.
+  Get the bolded values and reuse in step 8.
 
 7.  Log into an ssh session and get the github code from the needed branch, and upload the code to the sample app:
 
