@@ -31,7 +31,11 @@ Process for setting up a new subdomain & site:
 
 6. Go to mail chimp if desired and set up a list and an API key
  - the api key is in the accounts area
-    * API Key - in the upper right of the landing page, select account.  Then Extras -> API Key.  Then use the "Create a Key" button.  I recommend one per configuration, these are keys, after all, and we can create more than one, so let's save the pain and suffering of rekeying everything.  Right now, Scratch's account has 1 for test and 1 for live.
+    * API Key - in the upper right of the landing page, select account.  
+    * Then Extras -> API Key.  
+    * Then use the "Create a Key" button.  
+    * I recommend one per configuration, these are keys, after all, and we can create more than one, so let's save the pain and suffering of rekeying everything.  
+    *Right now, Scratch's account has 1 for test and 1 for live.
 
  - the list can be made in the lists area - to get parameters below, make an enrollment form of the type "super slick" and harvest the data from there - the URL, User, and APP ID will all be there.  They are part of the form 
 post:
