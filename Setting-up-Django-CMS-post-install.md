@@ -49,7 +49,10 @@ This is here because there is no landing page - once a landing page is created, 
 ### Editing a Page
 * Go into Edit mode (on the top bar, switch from "Live" to Draft)
 * Edit the Structure (Structure|Content is in the top bar in edit mode)
-* You'll see three sections - these are controlled by the base Django template that the developers can edit.  
+* You'll see three sections - these are controlled by the base Django template that the developers can edit. 
+
+[[images/Basic Editing.png|width=600px]]
+ 
 * The sections are:
   * Banner - grey in color - appears on every page, unless we create a special template in our gbe pages that omit it.
   * Big_Block - where flexible content can go.  Notice that it's BLACK - showing that the content changes for each page.
@@ -79,9 +82,6 @@ The placement, width and spacing around the banner are fixed, they are stored in
 
 * Go to the footer section in the structure view
 * For text - use the content selection icon to choose Generic --> Text
-
-[[images/TextEditor.png|width=600px]]
-
 * Paste in Footer Text.
 * NOTE the footer text is white on white so it won't show up on a white background.  Save it and check the text on the content view.
 
@@ -97,11 +97,16 @@ It can ALSO be accessed through the Admin:
 * go to Adminisitration... in the top banner
 * go to Filer->Folders and you'll see the same stuff shown here:
 
+[[images/Filer Basic Window.png|width=600px]]
+
 * I set up folders that made sense to me - Page Assets for general branding stuff, and the year folders for the rolls of winners, Howard Award Winners for the slideshow.
 
 
-
 ### The Text Editor & Styles
+
+Accessible when you select "Text" within any content holding block.
+![Text Editor](images/TextEditor.png)
+[[images/TextEditor.png|width=600px]]
 
 * Can edit text within the space of the Div it's stuck in.
 * "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
