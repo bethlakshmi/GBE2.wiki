@@ -1,6 +1,6 @@
 Betty uses the interface at:
 
-my.webfaction.com
+    my.webfaction.com
 
 To do this.  Betty has passed around the list of passwords including the login to this.  There is one web login, so if you've ever sent them a ticket for support - that's the same login.
 
@@ -14,16 +14,16 @@ Process for setting up a new subdomain & site:
 
 3.  go to Domains/Websites —> Websites - create a new website, reference the subdomain from step 1 - (there is an auto complete text field which will try to give you valid recommendations)
 
-- set up a django 1.6.5 server with python 2.7 for the “/“ path - let’s call this “gbesampleapp” for later reference
+  - set up a django 1.6.5 server with python 2.7 for the “/“ path - let’s call this “gbesampleapp” for later reference
    ** to see what would happen, I've used django 1.6.11 on both live and test and it appears to function well.
  
-- set up a static server for the “/static” path as recommended - and name something you can remember (gbesampleappstatic is my convention)
+  - set up a static server for the “/static” path as recommended - and name something you can remember (gbesampleappstatic is my convention)
 
-- set up a second static server for the “/media” path - this allows django to run in debug=false mode - and name something you can remember (gbesampleappmedia is my convention)
+  - set up a second static server for the “/media” path - this allows django to run in debug=false mode - and name something you can remember (gbesampleappmedia is my convention)
 
-- refer to the django setup support documentation when in doubt:  
+  - refer to the django setup support documentation when in doubt:  
 
-<https://docs.webfaction.com/software/django/getting-started.html?highlight=django%2520setup#getting-started-with-django>
+      <https://docs.webfaction.com/software/django/getting-started.html?highlight=django%2520setup#getting-started-with-django>
 
 4. Use Databases -> Databases to create a new database, or choose an existing DB to reuse.  Pick a username or create a clean one.  I tended to use a test DB password for ease of use and aim to have a separate account/password for the live site.
 
