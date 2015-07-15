@@ -64,7 +64,7 @@ The placement, width and spacing around the banner are fixed, they are stored in
 * Use the icon on the far right to add content
 * To add a picture - select Filer --> Image
 * The Image Window that pops up controls settings for **this** image being rendered in **this** place.  In this case, that's on every page... but for content that is unique to the page, it would only happen on a single page.
-![image](\Image Window.png)
+
 [[images/Image Window.png|width=600px]]
 
 * Enter choices here, of note:
@@ -79,6 +79,9 @@ The placement, width and spacing around the banner are fixed, they are stored in
 
 * Go to the footer section in the structure view
 * For text - use the content selection icon to choose Generic --> Text
+
+[[images/TextEditor.png|width=600px]]
+
 * Paste in Footer Text.
 * NOTE the footer text is white on white so it won't show up on a white background.  Save it and check the text on the content view.
 
