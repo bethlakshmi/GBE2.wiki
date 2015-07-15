@@ -44,8 +44,8 @@ post:
       * Choose your list, Choose Signup Forms, Choose Embedded Forms, Choose Super Slim
       * Look at the embedded code - everything you need is in this line:
 
-    > <form action="//**[MC_API_URL]**/subscribe/post?u=**[MC_API_USER]**&amp;id=**[MC_API_ID]**" method="post" 
-    > id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+    ` <form action="//**[MC_API_URL]**/subscribe/post?u=**[MC_API_USER]**&amp;id=**[MC_API_ID]**" method="post" `
+     `id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>`
 
   Get the bolded values and reuse in step 8.
 
