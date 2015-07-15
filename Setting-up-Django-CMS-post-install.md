@@ -109,7 +109,7 @@ It can ALSO be accessed through the Admin:
 
 Accessible when you select "Text" within any content holding block.
 
-[[images/TextEditor.png|width=600px]](images/TextEditor.png)
+[[images/TextEditor.png|width=600px]]
 
 * Can edit text within the space of the Div it's stuck in.
 * "source" will edit things, but some things don't work if they conflict with existing CSS or aren't translated properly by the editor.  At times I've had to use inspect element in Firefox to figure out what the problem was.
