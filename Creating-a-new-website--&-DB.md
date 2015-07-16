@@ -119,11 +119,13 @@ post:
 
 14. - try with a web browser, refresh a few times, if this doesn’t work, check error logs and be ready to wait an hour or two if there is no logging information - DNS tables take time to populate.
 
-If it still doesn’t work, the next step is verifying the settings and then check the ~/logs/user/error_gbesampleapp.log - if there is no such log, it’s almost a given that the app isn’t up and running or the site hasn’t been mapped to it.  
+     If it still doesn’t work, the next step is verifying the settings and then check the ~/logs/user/error_gbesampleapp.log - if there is no such log, it’s almost a given that the app isn’t up and running or the site hasn’t been mapped to it.  
 
-Failing that, check the other logs.
+    Failing that, check the other logs.
 
-Failing that, ask for help.
+    Failing that, ask for help.
+
+15.  - When it's up, check the /admin and update the Sites area with the correct hostname and the site name.  This impacts the django-cms header (the site name... in a basic install, the default is example.com), and also the communication that comes from the email for password reset.  If you don't have a hostname that is valid for the site, password reset email links will not work.
 
 # Updating
 
