@@ -1,3 +1,5 @@
+# New Install
+
 Betty uses the interface at:
 
     my.webfaction.com
@@ -123,5 +125,7 @@ Failing that, check the other logs.
 
 Failing that, ask for help.
 
+# Updating
 
+Only do steps 7, 12, 13, 14 and then verify the new additions and do a regressive test.
 
