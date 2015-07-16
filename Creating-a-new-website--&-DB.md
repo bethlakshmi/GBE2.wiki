@@ -107,10 +107,11 @@ post:
 11. - remove ~/webapps/gbesampleapp/myproject as it’s superfluous - it may trigger errors if you haven't configured correctly.  I find it easier to fix the "can't find myproject" type errors than to figure out why it's running myproject when it should be running expo.
 
 12.  got to ~/webapps/gbesampleapp/expo and...
-
-   `python manage.py collectstatic`
-   `python manage.py syncdb`
-   `python manage.py  migrate `
+    ```
+    python manage.py collectstatic
+    python manage.py syncdb
+    python manage.py  migrate
+    ```
 
 13. - restart the server (in ~/webapps/gbesampleapp/apache2/bin/restart)
 
