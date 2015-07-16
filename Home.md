@@ -18,10 +18,10 @@ The "Brown Paper Settings" contains the authentication information for BPT.  It 
 The "Brown Paper Events" is a table listing all of the BPT event IDs that will be used on the website.  New events can be added by updating this list.  Again, if the table needs to be cleared, take a copy and update afterwards.
 
 ### Pushing changes to the server
-Live Server - [Creating a new website & DB](Creating a new website & DB) 
+Live Server - [Creating a new website & DB](Creating-a-new-website--&-DB) 
 
 Test Stacks - 
-* [Creating a new website & DB](Creating a new website & DB) 
+* [Creating a new website & DB](Creating-a-new-website--&-DB) 
 * [Sync with live data & media](Sync with live data & media)
 
 ### aliases
