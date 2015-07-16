@@ -51,8 +51,8 @@ post:
 
 7.  Log into an ssh session and get the github code from the needed branch, and upload the code to the sample app:
 
-    `cd ~/git-drop`
-    `rm -rf GBE2.old`
+    `cd ~/git-drop
+    rm -rf GBE2.old`
     `mv GBE2 GBE2.old`
     `git clone https://github.com/bethlakshmi/GBE2.git`
     `cp -r ~/git-drop/GBE2/expo/ ~/webapps/gbesampleapp/`
