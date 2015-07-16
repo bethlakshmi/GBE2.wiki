@@ -59,45 +59,46 @@ post:
 
 8. create a file in ~/webapps/gbesampleapp/expo/expo for local_settings.py - 
 
-    `SECRET_KEY=` 
-    `#Insert a secret key - new ones can be made from the Net.`
+    ```
+    SECRET_KEY=
+    #Insert a secret key - new ones can be made from the Net.
 
-    `DEBUG = False `
-    `TEMPLATE_DEBUG = False`
+    DEBUG = False 
+    TEMPLATE_DEBUG = False
 
-   `ALLOWED_HOSTS = ['domain created in step 2']`
-   `LOGIN_REDIRECT_URL = '/'`
+   ALLOWED_HOSTS = ['domain created in step 2']
+   LOGIN_REDIRECT_URL = '/'
 
-   `DATABASES = {`
-       `'default': {`
-            `'ENGINE': 'django.db.backends.mysql',`
-             'USER': 'user created in step 4',
-             'PASSWORD': 'password  created in step 4',
-             `'HOST': '',`
-            `'PORT': '',`
-       `}`
-   `}`
+   DATABASES = {
+       'default': {
+            'ENGINE': 'django.db.backends.mysql',
+            'USER': 'user created in step 4',
+            'PASSWORD': 'password  created in step 4',
+            'HOST': '',
+            'PORT': '',
+        }
+    }
 
-   `# From Step 3`
-   `STATIC_ROOT = '/home/gbelive/webapps/gbesampleappstatic/'`
-   `#STATIC_ROOT = '/'`
-   `MEDIA_ROOT = '/home/gbelive/webapps/gbesampleappmedia/'`
+    # From Step 3
+    STATIC_ROOT = '/home/gbelive/webapps/gbesampleappstatic/'
+    #STATIC_ROOT = '/'
+    MEDIA_ROOT = '/home/gbelive/webapps/gbesampleappmedia/'
 
-   `# See Step 6 for how to set up the MC stuff`
-   `MC_API_KEY = '[from step 6]'`
-   `MC_API_URL = '//[from step 6]'`
-   `MC_API_USER = '[from step 6]'`
-   `MC_API_ID = '[from step 6]'`
+    # See Step 6 for how to set up the MC stuff
+    MC_API_KEY = '[from step 6]'
+    MC_API_URL = '//[from step 6]'
+    MC_API_USER = '[from step 6]'
+    MC_API_ID = '[from step 6]'
 
-   `# From step 5`
-   `EMAIL_HOST = 'smtp.webfaction.com'`
-   `EMAIL_HOST_USER ='[set up in step 5]'`
-   `EMAIL_HOST_PASSWORD = '[set up in step 5]'`
-   `DEFAULT_FROM_EMAIL = '[pick an email is checked, don't just send it to betty, please.]'`
-   `SERVER_EMAIL = '[have been using the same as DEFAULT_FROM_EMAIL]'`
-   `EMAIL_USE_TLS = False`
-   `USER_CONTACT_RECIPIENT_ADDRESSES = ['[contact email address - I have yet to see this be used]']`
-
+    # From step 5
+    EMAIL_HOST = 'smtp.webfaction.com'
+    EMAIL_HOST_USER ='[set up in step 5]'
+    EMAIL_HOST_PASSWORD = '[set up in step 5]'
+    DEFAULT_FROM_EMAIL = '[pick an email is checked, don't just send it to betty, please.]'
+    SERVER_EMAIL = '[have been using the same as DEFAULT_FROM_EMAIL]'
+    EMAIL_USE_TLS = False
+    USER_CONTACT_RECIPIENT_ADDRESSES = ['[contact email address - I have yet to see this be used]']
+    ```
 
 9. do “mkdir static” in ~/webapps/gbesampleapp/expo/expo  - nothing will ever get copied here, but I needed it to make settings work.
 
