@@ -20,8 +20,9 @@ The "Brown Paper Events" is a table listing all of the BPT event IDs that will b
 ### Pushing changes to the server
 Live Server - [Creating a new website & DB](Creating a new website & DB) 
 
-Test Stacks - [Creating a new website & DB](Creating a new website & DB) 
-    Then... [Sync with live data & media](Sync with live data & media)
+Test Stacks - 
+* [Creating a new website & DB](Creating a new website & DB) 
+* [Sync with live data & media](Sync with live data & media)
 
 ### aliases
 some aliases are defined:
