@@ -129,5 +129,5 @@ post:
 
 # Updating
 
-Only do steps 7, 12, 13, 14 and then verify the new additions and do a regressive test.
+Only do steps 7, 12, 13, 14, 15 and then verify the new additions and do a regressive test.
 
