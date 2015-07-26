@@ -1,0 +1,47 @@
+# BIDDING Paths	
+<table>
+<tr>
+<td>Create Class</td><td>/class/create</td>
+</tr>
+<tr>
+<td>Create Act</td><td>/act/create/</td>
+</tr>
+<tr>
+<td>Vendor Bid</td><td>/vendor/create/</td>
+</tr>
+<tr>
+<td>Panelist Bid</td><td>/conference/volunteer/</td>
+</tr>
+<tr>
+<td>Class Idea</td><td>/class/propose</td>
+</tr>
+<tr>
+<td>Volunteer</td><td>/volunteer/bid/</td>
+</tr>
+</table>
+	
+# EVENT LISTING Paths	
+<table>
+<tr>
+<td>Every Event</td><td>/scheduler/view_list/</td>
+</tr>
+<tr>
+<td>Special Events</td><td>/scheduler/view_list/Special/</td>
+</tr>
+<tr>
+<td>Conference Classes</td><td>/view_list/Class/</td>
+</tr>
+<tr>
+<td>Shows</td><td>/scheduler/view_list/Show/</td>
+</tr>
+</table>
+	
+# OTHER Paths	
+<table>
+<tr>
+<td>Fashion Faire</td><td>/fashion_faire/</td>
+</tr>
+<tr>
+<td>ticket lists</td><td>/ticketing</td>
+</tr>
+</table>
