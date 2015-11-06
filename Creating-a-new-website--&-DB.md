@@ -127,17 +127,18 @@ post:
 
 15.  - When it's up, check the /admin and update the Sites area with the correct hostname and the site name.  This impacts the django-cms header (the site name... in a basic install, the default is example.com), and also the communication that comes from the email for password reset.  If you don't have a hostname that is valid for the site, password reset email links will not work.
 
-16.  - Install and configure the cron jobs that take care of routine tasks outside of Python/Django and the webapp itself.  There are four of them that matter.  
-**  trans_cron.sh
+16.  - Install and configure the cron jobs that take care of routine tasks outside of Python/Django and the webapp itself.  There are four of them that matter, and they can be found in the cron directory of the repository.
+  
+- trans_cron.sh
         This shell script fires off the transaction processor, transaction_cron_job.py.  It sets some shell variables so the Python script has a functional environment to work in, which itself just configures the Django environment, imports the appropriate model from the webapp, which, in turn pulls in completed ticketing transactions from Brown Paper Tickets.  It should run every minute.
 
-**  remote_backup.rc
+- remote_backup.rc
         This shell script backs up important files to a remote location via ssh secured rsync.  It used a remote public key, so anyone should be able to look at the script and figure out how to access the backups.  Currently, the backups reside in a remote user account on a server at paxdraconis.org.  Since paxdraconis also has offline storage, it is considered sufficient for the moment, but a conversation about better offsite storage for our backups would be wise.  Currently included in the backups are all of our image files, a current copy of the local_settings.py file (need to update this to include a timestamped repository of settings files as they change, so things like the appropriate passwords for db backups do not get lost in the shuffle between sites), and a mysqldump of the database from db_backups.rc.  This should run either daily, or twice daily.
 
-**  image_resize.py
+- image_resize.py
         The Python script checks for new images that have been uploaded, and creates thumbnails of them, storing them in a place where Django can automatically use them in place of the originals.  This allows for much better load times on any page that has more then a couple of images.  It should run every five minutes.
 
-**  db_backup.rc
+- db_backup.rc
         This shell script creates a backup of the database used by the GBE webapp, as a mysqldump.  It then checks that the backup is different from previous versions, and deletes it if not.  It keeps two local database backups, and attempts to scp new ones to paxdraconis.  Failing this, remote_backup.rc will catch new backups and rsync them to paxdraconis.  Movig our database backups to a Django export type backup, as opposed to a mysqldump backup, would be an obvious improvement.  This script should be executed daily, or up to four times a day during peek usage (such of Jan and Feb).
 
 
