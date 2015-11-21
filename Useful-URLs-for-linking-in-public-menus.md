@@ -36,6 +36,8 @@
 <td>Shows</td><td>/scheduler/view_list/Show?conference=GBE2016</td>
 </tr>
 </table>
+
+The "GBE2016" is the slug for the conference.  Slugs can be set in the Admin pages, each conference has a slug.  So, if you want GBE 2015, it's "GBE2015" unless someone changes the slug.
 	
 # OTHER Paths	
 <table>
