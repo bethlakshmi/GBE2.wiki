@@ -23,16 +23,17 @@
 # EVENT LISTING Paths	
 <table>
 <tr>
-<td>Every Event</td><td>/scheduler/view_list/</td>
+<td>Every Event * still has an open bug, do not use</td><td>/scheduler/view_list/?conference=GBE2016</td>
+
 </tr>
 <tr>
-<td>Special Events</td><td>/scheduler/view_list/Special/</td>
+<td>Special Events</td><td>/scheduler/view_list/Special?conference=GBE2016</td>
 </tr>
 <tr>
-<td>Conference Classes</td><td>/view_list/Class/</td>
+<td>Conference Classes</td><td>/scheduler/view_list/Class?conference=GBE2016</td>
 </tr>
 <tr>
-<td>Shows</td><td>/scheduler/view_list/Show/</td>
+<td>Shows</td><td>/scheduler/view_list/Show?conference=GBE2016</td>
 </tr>
 </table>
 	
