@@ -18,13 +18,15 @@
 <tr>
 <td>Volunteer</td><td>/volunteer/bid/</td>
 </tr>
+<tr>
+<td>Costume Bid (COMING SOON!)</td><td>/costume/create/</td>
+</tr>
 </table>
 	
 # EVENT LISTING Paths	
 <table>
 <tr>
-<td>Every Event * still has an open bug, do not use</td><td>/scheduler/view_list/?conference=GBE2016</td>
-
+<td>All Events for a conference</td><td>/scheduler/view_list/?conference=GBE2016</td>
 </tr>
 <tr>
 <td>Special Events</td><td>/scheduler/view_list/Special?conference=GBE2016</td>
