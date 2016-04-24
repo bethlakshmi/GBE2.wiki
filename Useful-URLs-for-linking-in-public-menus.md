@@ -19,7 +19,7 @@
 <td>Volunteer</td><td>/volunteer/bid/</td>
 </tr>
 <tr>
-<td>Costume Bid (COMING SOON!)</td><td>/costume/create/</td>
+<td>Costume Bid</td><td>/costume/create/</td>
 </tr>
 </table>
 	
