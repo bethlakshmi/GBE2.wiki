@@ -1,6 +1,17 @@
 Welcome to the GBE2 wiki!
 
-Some notes. Feel free to impose structure or order if you wish. 
+## Team Meetings
+
+*1st Thursday of every month @ 10pm: phone conference stand-up.*
+1 617 444 4901
+Bridge 483032
+
+This conference bridge will work if Betty is on, it's her bridge.  The moderator code is held by her, so if someone else is moderating, we need a different bridge on an ad hoc basis.
+
+*3rd Thursday of every month @ 5:30pm: face-to-face meeting at Akamai*
+50 Hampshire St., Cambridge MA.  You'll need to call or text Betty to get into the building.  If you don't have her phone number, please get it from someone.  We're not posting it here.
+
+## Some notes. Feel free to impose structure or order if you wish. 
 
 ## [Privilege Management] (Privilege Management)
 
@@ -50,12 +61,5 @@ Please do not touch settings.py on the server without checking in with at least 
 
 [Uniquifying a list] (Uniquifying a list)
 
-## Team Meetings
 
-Are Thursdays at 10:00 PM EDT, 7:00 PM PDT.
-
-1 617 444 4901
-Bridge 483032
-
-This conference bridge will work if Betty is on, it's her bridge.  The moderator code is held by her, so if someone else is moderating, we need a different bridge on an ad hoc basis.
 
