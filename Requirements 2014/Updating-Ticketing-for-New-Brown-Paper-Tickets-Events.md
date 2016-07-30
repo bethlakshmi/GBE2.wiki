@@ -6,9 +6,14 @@ http://www.brownpapertickets.com/event/XXXXXX
 
 where XXXXXX is the six digit numeric event id.
 
-2)  Open the Admin interface for the GBE website, and navigate to Ticketing -> Brown Paper Events.  You should see a list of existing BPT event ids.
+2)  Open the Admin interface for the GBE website, and navigate to Ticketing -> [Brown Paper Events ](http://www.burlesque-expo.com/admin/ticketing/brownpaperevents/).  You should see a list of existing BPT event ids.
 
-3)  Add a row to the database.  Insert the event ID as indicated.  Check the appropriate box if the event will be used for vendor submission or act submission.
+3)  Click "Add Brown Paper Ticket" event.  Insert the event ID as indicated. Also:
+ - if this is an Act or Vendor Fee - click the appropriate fee checkbox
+ - if this is a Ticket we'd highlight (like conf, whole shebang, etc) - click Primary
+ - if this is a Whole Shebang - click include Most
+ - if this is the conference - click include conference
+ - if this is a show ticket or socialite please pick the events that it applies to from the pick list (sorry, I know it's huge, beware it's every event ever.)
 
 4)  Save the changes.
 
@@ -16,10 +21,10 @@ where XXXXXX is the six digit numeric event id.
 
 6)  Go to Special -> Ticket Items.
 
-7)  There is a button on this page named "Syncronize With Brown Paper Tickets"  at the bottom.  Click it.
+7)  There is a button on this page named "Synchronize With Brown Paper Tickets"  at the bottom.  Click it.
 
 8)  The new tickets should show up.  Transactions will be imported automatically.
 
--Marcus
+
 
   
