@@ -9,18 +9,18 @@ There are several Date and Time formats available within the settings.py file, e
 
 They are primarily used in either views or templates.  To use them in the views, first you need to import the format filter from utils and the formats from settings.py:
 
-  from django.utils.formats import date_format
-  from expo.settingts import (
-      DATETIME_FORMAT,
-      TIME_FORMAT,
-  )
+    from django.utils.formats import date_format
+    from expo.settingts import (
+        DATETIME_FORMAT,
+        TIME_FORMAT,
+    )
 
 Then, when you need formatted text of the date/time object, you use the date_format function with the object and appropriate format:
 
-eventinfo['datetime'] = date_format(entry['schedule_event'].starttime, "DATETIME_FORMAT")
+    eventinfo['datetime'] = date_format(entry['schedule_event'].starttime, "DATETIME_FORMAT")
 
 To use the formats in templates, you first need to import the formats into the view that is using the template (since it gets passed in), then use the date: tags to specify the appropriate format like this:
 
-  <label class="sched_detail">Time:</label> {{ sched_event.start_time|date:_("DATETIME_FORMAT")}} - {{ sched_event.end_time|date:_("TIME_FORMAT")}}<br>
+      <label class="sched_detail">Time:</label> {{ sched_event.start_time|date:_("DATETIME_FORMAT")}} - {{ sched_event.end_time|date:_("TIME_FORMAT")}}<br>
 
 The template parser is fairly strict about spacing about the | mark, and the underscore is needed to get the parens to parse correctly.
