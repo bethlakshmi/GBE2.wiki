@@ -48,6 +48,7 @@ and then realize that you've just overwritten any images and files that have bee
     python manage.py migrate
 
 **Total sequence for live**
+
     cd ~/git-drop
     rm -rf GBE2.old
     mv GBE2 GBE2.old
