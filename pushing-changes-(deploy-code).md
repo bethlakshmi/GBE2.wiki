@@ -34,3 +34,25 @@ and then realize that you've just overwritten any images and files that have bee
 * Ticketing - if you have utterly hosed the database, you have destroyed tickeing information.  The critical information to save before and DB redo is in Ticketing -> Brown paper settings
 
 * if you are playing with the server and get into trouble, call Jon. 
+
+
+**Total command sequence for Test:**
+
+cd ~/git-drop
+rm -rf GBE2.old
+mv GBE2 GBE2.old
+git clone https://github.com/bethlakshmi/GBE2.git 
+cp -r ~/git-drop/GBE2/expo/ ~/webapps/gbe2016test/
+cd ~/webapps/gbe2016test/expo
+python manage.py collectstatic
+python manage.py migrate
+
+**Total sequence for live**
+cd ~/git-drop
+rm -rf GBE2.old
+mv GBE2 GBE2.old
+git clone https://github.com/bethlakshmi/GBE2.git 
+cd ~/webapps/gbelive/expo
+cp -r ~/git-drop/GBE2/expo/ ~/webapps/gbelive/
+python manage.py collectstatic
+python manage.py migrate
