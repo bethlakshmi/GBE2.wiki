@@ -54,21 +54,9 @@ The "GBE2016" is the slug for the conference.  Slugs can be set in the Admin pag
 
 ## Privileged Calendar paths
 
-/scheduler/export_calendar/?[conference=<_conference slug_>;][event_types=<_event type_>;][cal_format=<_calendar_format_>;][day=<_day of week_>]
+/scheduler/export_calendar/
 
-- **conference slug:** = the slug for the conference, ie 'gbe2016', but also by default it's the current conference
-- **event type:**  One of the following words, default = 'All':
-  - Show = All shows, and special events - everything that is not a conference class and not a volunteer opportunity
-  - Class = conference classes
-  - others are TBD
-  - All - everything for that day 
-- **calendar_format** = 
-  - gbook = Guidebook CSV template style - should import to Guidebook verbatim
-  - ical = iCalendar format - can be imported to icalendar
-- day of week = as in 'Saturday', or 'Sunday' - gets events only for that day
-
-
-
+Exports in guidebook format the calendar bookings of the current conference.
 
 # OTHER Paths	
 <table>
