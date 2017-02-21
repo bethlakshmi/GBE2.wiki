@@ -1,7 +1,10 @@
 # Updating from existing data
 
+
 To use:
-1 - sync with latest django 1.7 branch and reprovision vagrant
+1 - sync with latest django 1.7 branch (GBE-806 or master) and reprovision vagrant
+
+** if you are on webfactional - you need to create a new web app in the console, set it to django 1.7 and then upgrade libraries there.  Read web factional docs on how to do this ***
 
 2 - update DB with mysql:
 
@@ -22,4 +25,7 @@ source _(latest copy of GBE production data, or similar)_;
 ```
 # Create fresh DB
 
-- the problem right now is that image_gallery causes failure when it's in the settings file.  Still researching.
+./manage.py migrate
+
+Will create a new empty DB.
+You'd need to force a new Admin in there - it doesn't auto create one.
