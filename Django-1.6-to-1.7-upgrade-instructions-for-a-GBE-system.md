@@ -18,6 +18,10 @@ source _(latest copy of GBE production data, or similar)_;
 
 ```
 ./manage.py migrate easy_thumbnails --fake 0002
+```
+note, at this stage, type 'yes' if this is a circa-Expo 2017 database.  The migration catches that there are unreferenced tables that could be deleted.  Go ahead and cleanup the two equipment related tables in scheduler.  We don't use them.
+
+```
 ./manage.py migrate cms --fake 0011
 ./manage.py migrate image_gallery --fake
 ./manage.py migrate post_office --fake 0002
