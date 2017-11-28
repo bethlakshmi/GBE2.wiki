@@ -42,15 +42,19 @@
 The "GBE2016" is the slug for the conference.  Slugs can be set in the Admin pages, each conference has a slug.  So, if you want GBE 2015, it's "GBE2015" unless someone changes the slug.
 	
 # CALENDAR Paths	
-/scheduler/<_event type_>/<_day of week_>
+/calendar/<_calendar type_>?
 
-- **event type:**  One of the following words:
-  - Show = All shows, and special events - everything that is not a conference class and not a volunteer opportunity
-  - Class = conference classes
-  - Volunteer Opportunity = yes, with a space in it - the volunteer opportunities
-  - Special Event = yes, with a space - special events, no shows
-  - All - everything for that day
-- **day of week:** Full word for day of week, with capital - i.e., Saturday, Sunday, etc.
+- **calendar type:**  One of the following words:
+  - General = All shows, and special events - everything that is not a conference class and not a volunteer opportunity
+  - Conference = conference classes
+  - Volunteer = the volunteer opportunities (not the staff areas, just the volunteer slots)
+
+That gives the first day of the default conference (first current or upcoming conference).
+
+Add ons in the GET request:
+- day=mm-dd-yyyy = shows the events of the given calendar type for the given day.
+- conference=<_conference_slug_> - the shortened form of the conference, typically GBEYYYY or GBEYYYY_summer - gets the first day of the given conference (unless also used with day)
+
 
 ## Privileged Calendar paths
 
