@@ -40,7 +40,12 @@
 </table>
 
 The "GBE2016" is the slug for the conference.  Slugs can be set in the Admin pages, each conference has a slug.  So, if you want GBE 2015, it's "GBE2015" unless someone changes the slug.
-	
+
+# Specific Events
+/scheduling/details/<_event_id_>
+
+- **event_id** = the unique id for this event, the gbe event, not any particular scheduling instance.  All scheduled times are shown with the event on this page.
+
 # CALENDAR Paths	
 /calendar/<_calendar type_>?
 
