@@ -26,16 +26,16 @@
 # EVENT LISTING Paths	
 <table>
 <tr>
-<td>All Events for a conference</td><td>/scheduler/view_list/?conference=GBE2016</td>
+<td>All Events for a conference</td><td>/scheduling/view_list/?conference=GBE2016</td>
 </tr>
 <tr>
-<td>Special Events</td><td>/scheduler/view_list/Special?conference=GBE2016</td>
+<td>Special Events</td><td>/scheduling/view_list/Special?conference=GBE2016</td>
 </tr>
 <tr>
-<td>Conference Classes</td><td>/scheduler/view_list/Class?conference=GBE2016</td>
+<td>Conference Classes</td><td>/scheduling/view_list/Class?conference=GBE2016</td>
 </tr>
 <tr>
-<td>Shows</td><td>/scheduler/view_list/Show?conference=GBE2016</td>
+<td>Shows</td><td>/scheduling/view_list/Show?conference=GBE2016</td>
 </tr>
 </table>
 
